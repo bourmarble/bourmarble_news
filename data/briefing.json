@@ -1,6 +1,226 @@
 {
- "updated": "2026-12-01 18:49",
+ "updated": "2026-12-03 01:43",
  "days": [
+  {
+   "date": "2026-12-03",
+   "mode": "ai",
+   "issues": [
+    {
+     "cat": "sales",
+     "title": "한국 수출 사상 첫 1조 달러 돌파 속 대미 관세·통상 압박 지속",
+     "summary": "11월 수출액이 사상 최대를 기록하며 연간 수출 1조 달러 시대를 열었으나, 트럼프 행정부의 상시 관세 압박과 무역 규제로 대외 불확실성이 커지고 있습니다.",
+     "what": "한국 수출액이 1216억 달러를 기록하며 사상 최대치를 경신하고 연간 수출 1조 달러를 돌파했으나, 미국의 지속적인 관세 압박과 통상 규제가 리스크로 대두됨.",
+     "why": "AI 반도체 등 주력 품목의 수요 호조로 수출 실적 자체는 성장했으나, 보호무역주의 기조 속에서 각국에 대한 관세 위협이 상존하기 때문.",
+     "impact": "해외영업 담당자는 단순 실적 확대를 넘어 강화되는 수입국의 관세 정책과 통상 규제를 모니터링하고 원가 구조를 방어해야 합니다.",
+     "tags": [
+      "한국 수출",
+      "트럼프 관세",
+      "AI 반도체"
+     ],
+     "sources": [
+      {
+       "name": "울산일보",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1KdWV3cFFDd3RzU01fMURiYjU1N1hGMnlQdW9EYkdMSDV4QngyRHdMbmxlWkRsQXNQcEdZQTJJSG1QeGlRUDVJREM2YWxZRGRDdkVadGlzcFUweWRnMW9LNUs1R2RhX2VaTTFHVkVn?oc=5"
+      },
+      {
+       "name": "제민일보",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9QbFhjR3h2UVJsWFVMUHJ4T3puQ3A0b2lLMS14TWpxZmhfVS1idTluMDRFRWlXeVRoTS1TaFJ0STJUUzdUT19oZHJfYUhCdGtlMXB5RjctWkh2bElPWTl0YnlIZmg0dw?oc=5"
+      },
+      {
+       "name": "OBC 뉴스",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1kYmp2alQtNklWYkVMZk0yNHVIZXZTNzA3em9waUQzZE9sWnd2NFVJX0l6OFJaNlNBeXVZaG5TVzNjd2tudEtyWnBNU1hpTS1mX3RZZlhvMm9CaFNqdDN2elpDcVU3YW9ITWc?oc=5"
+      }
+     ],
+     "questions": [
+      {
+       "q": "수출 1조 달러 달성에도 불구하고 해외영업 담당자로서 가장 경계해야 할 대외 리스크는 무엇인가요?",
+       "hint": "미국의 관세 압박 등 보호무역주의와 통상 규제 강화에 따른 바이어의 비용 부담 증가"
+      },
+      {
+       "q": "관세 인상 압박이 거세질 때 해외영업 현장에서 활용할 수 있는 대응 전략은 무엇이 있나요?",
+       "hint": "현지 생산 거점 다변화, 원산지 증명 철저, 부가가치 기준 충족 등 관세 회피 전략 제시"
+      }
+     ],
+     "unverified": []
+    },
+    {
+     "cat": "log",
+     "title": "내년 해운 컨테이너 운임 30% 하락 전망과 선복 공급 과잉",
+     "summary": "제네타 등 업계는 내년 컨테이너 운임이 30% 하락할 것으로 전망하며 선복 공급 과잉이 본격화될 것으로 보고 있습니다.",
+     "what": "선복 공급 과잉 심화로 인해 내년 컨테이너 해상 운임이 30세 이상 하락할 것이라는 전망이 제기됨.",
+     "why": "신조선 유입에 따른 공급 능력 확대 대비 물동량 증가세가 이를 따라가지 못해 수급 불균형이 발생하기 때문.",
+     "impact": "물류 및 SCM 담당자는 하락하는 운임 환경에 맞춰 장기 운송 계약(SC) 협상을 유리하게 이끌어 물류비를 절감해야 합니다.",
+     "tags": [
+      "제네타",
+      "컨테이너 운임",
+      "HMM"
+     ],
+     "sources": [
+      {
+       "name": "해사신문",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1CbUt3OGpyUzNUaXZlaTFfd25MNmxJME0tamk5d213SGZ0YVU0RmZPNUJsRGYyQlBFcThxNFY2UWE1cVFtNWdUSjdlLVM4dkJMZkprLTA1V2l1UDdnSnlCYnBMYVhRTzcycWlV?oc=5"
+      },
+      {
+       "name": "부산일보",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ZejdPX2ttZ3M2YWFTS1hMakJrVm95U2tsV2RnTWxzUkdTUk5jQ3JjWU5KQmU5YjdBZ3RBQWp2Y0tLblVadFplLVpjSnZTSnAtS3VrNFgyUzFrc2JtUmZYQlFBRUctRlZRYW9INFhTVWRMNk12?oc=5"
+      },
+      {
+       "name": "뉴스투데이",
+       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ZejVlUEFZRWVfUVZjMUJxdnhsWGtGMEZSV1JMNTIyZ2czTVBMd0poQkt1TW1JZEZqcm11RUttS3ZLYlVBYXhJRmlCWlg1OGpTS1dUOFpfQl9tSkNoS1E?oc=5"
+      }
+     ],
+     "questions": [
+      {
+       "q": "운임 하락세가 예상되는 상황에서 SCM 담당자로서 장기계약(SC)을 체결할 때의 전략은?",
+       "hint": "운임 하락의 이점을 누리되 스팟(Spot)과 장기 계약의 비중을 유연하게 조절"
+      },
+      {
+       "q": "선복 공급 과잉이 선사들의 전략과 화주들의 물류비에 미치는 영향은 무엇인가요?",
+       "hint": "선사들의 디스토리지 대응 및 화주들의 운송비 협상력 우위 확보"
+      }
+     ],
+     "unverified": []
+    },
+    {
+     "cat": "sales",
+     "title": "원·엔 환율 19년 만에 최저치 경신 및 환율 변동성 확대",
+     "summary": "원·엔 환율이 19년 만에 최저치를 경신하고 달러·원 환율이 소폭 반등하는 등 환율 변동성이 커지고 있습니다.",
+     "what": "원·엔 환율이 820원대로 하락해 19년 만에 최저치를 기록하고, 달러·원 환율도 1326원대에서 등락을 거듭함.",
+     "why": "글로벌 환율 시장의 강달러 기조와 엔화 가치 변동, 국내외 증시 및 수출입 네고 물량 유입 등의 복합 작용.",
+     "impact": "해외영업 담당자는 일본 경쟁사와 경합하는 품목에서 가격 경쟁력 약화 우려를 점검하고, 환헤지 전략을 재검토해야 합니다.",
+     "tags": [
+      "원엔 환율",
+      "환율 전망",
+      "달러원 환율"
+     ],
+     "sources": [
+      {
+       "name": "아이즈매거진 | eyesmag",
+       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBSbDlqa3hzRFB3d19zOHdENjlOSWRjNG81aGg5OUR4cWYxRjFOeGw4d01mSjRYM19heUZNQ3ZzOW9lSHZOeHVaR2xLMkhNYWota09VenlqdDdBdzZicEZnQlpzZFhFUTFvZVNHTWVmcHBhUjlrbWF6bDVn?oc=5"
+      },
+      {
+       "name": "내외뉴스통신",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9nZWRUbUVYY2FNaFN5bE5lTWxaZjRHay1OOFNhaVJ4aGFTQU1qWDJ5TmZhNU94Z3ZOdXhLemNZVUNIMzlYWnM3RDdJRjJ0dF82N0EzYWFtOGR6Ny1ibkdzOWQ3SzEtaUNwOEZaM9IBcEFVX3lxTE9qWnZMX0xJOWYyblZYZTRlUm5FQ200SXhNX1VGMmpBbklKd2JTWnNmV3doN2sycTFwekhKOFRJbXRUSzBDTF91ejNBa0RQc2xhU1l3VmVPUVBhYjBjb1d3ZC1IWmNFNEFEal9xdFRXaEs?oc=5"
+      },
+      {
+       "name": "뉴스1",
+       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5reC1XQVBodVpmS0xPMk9pclcxQ3Jwc0gydTlTMGliaXlGOFE4OGRGeWZZT0VyMjhUSldicExtSlVVQkdXQjctTFJYNFhfcWlTdHR4dDZ6V3M1Vm5pYm9v?oc=5"
+      }
+     ],
+     "questions": [
+      {
+       "q": "원·엔 환율 최저치 경신이 일본과 경쟁하는 수출 기업의 해외영업에 미치는 영향은 무엇인가요?",
+       "hint": "일본 기업의 가격 경쟁력 우위 심화로 인한 수출 마진 압박 및 대응 필요성"
+      },
+      {
+       "q": "환율 변동성이 클 때 해외영업 계약 체결 시 어떤 금융적 대비를 해야 하나요?",
+       "hint": "환헤지 상품 활용 및 결제 통화 다변화"
+      }
+     ],
+     "unverified": [
+      "820",
+      "1326"
+     ]
+    },
+    {
+     "cat": "log",
+     "title": "한세실업, 베트남서 현장 경영 및 공급망 다변화 추진",
+     "summary": "한세실업 부회장이 베트남에서 첫 벤더 데이를 개최하며 현장 경영을 통해 공급망 다변화와 파트너십 강화를 도모하고 있습니다.",
+     "what": "한세실업이 베트남 현지에서 협력업체들을 대상으로 '벤더 데이'를 열고 공급망 결속력을 다짐.",
+     "why": "글로벌 생산 거점의 리스크를 관리하고 협력사와의 긴밀한 소통을 통해 안정적인 의류 제조 및 수출 공급망을 구축하기 위함.",
+     "impact": "물류 및 SCM 신입 지원자는 해외 생산기지와의 리드타임 관리와 현지 협력사 네트워크 구축의 중요성을 인식해야 합니다.",
+     "tags": [
+      "한세실업",
+      "베트남",
+      "공급망"
+     ],
+     "sources": [
+      {
+       "name": "더구루",
+       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9oRTI1NjBsVTVuNEkxT3NGTUtYUk9jVXp2VFpBdG1uckpud01OWnBJSTMxcUJXQ2JfcXlVZkpsWFFiWDRwdGpIcVdOWVRoNjBsRHMwaklZZDd2SV8xN2djTWVsUQ?oc=5"
+      },
+      {
+       "name": "택스워치",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0xLUNhT1JoY0Z6S2RUODZuR3J6VW1qWkpHLTNlRVpsdTBicEtvOEV3cUk4UERIcnpiNk5wRVBwRHJBeE5WNTB4YzRoOGtNemdiRkxXTE0xUmN3QUdodTRwNW01aEE?oc=5"
+      }
+     ],
+     "questions": [
+      {
+       "q": "해외 생산 거점(예: 베트남)에서 벤더 데이 같은 현장 경영이 SCM 관점에서 갖는 의미는?",
+       "hint": "협력사와의 파트너십 강화 및 품질·납기 리스크 사전 차단"
+      },
+      {
+       "q": "현지 생산 시 미국 등 주요 시장의 관세나 규제가 바뀔 때 SCM 차원에서는 어떻게 대응해야 하나요?",
+       "hint": "원부자재 소싱처 변경 및 생산지 유연성 확보"
+      }
+     ],
+     "unverified": []
+    },
+    {
+     "cat": "sales",
+     "title": "미국 전력망 특수 속 변압기 등 K-전력기기 수출 급증",
+     "summary": "미국 전력망 특수의 영향으로 변압기 등 한국 전력기기 수출이 52% 이상 급증하며 관련 기업들의 증설이 가속화되고 있습니다.",
+     "what": "미국의 노후 전력망 교체 수요에 힘입어 변압기를 비롯한 K-전력기기 수출이 큰 폭으로 증가함.",
+     "why": "친환경 에너지 전환 및 AI 데이터센터 확충 등으로 전력 인프라 수요가 급증했기 때문.",
+     "impact": "해외영업 담당자는 대형 인프라 프로젝트 수주 시 현지 규격 인증과 장기 납기 일정을 조율하는 능력이 요구됩니다.",
+     "tags": [
+      "변압기",
+      "K전력기기",
+      "미국 전력망"
+     ],
+     "sources": [
+      {
+       "name": "S저널",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE85WllQbDJPbE1qZlF4eXJJcUZHeDVBNm1ES0VKU05mcl9pU0NUdmdRcy01ZVBCUWJ5Wk53Mm9hdzRIdEE0NmRSTVdkc2dOLWtQVTZ1MHFLclNsc2x4NnhBSDVOcDVqaHYxdG5yUXdB?oc=5"
+      }
+     ],
+     "questions": [
+      {
+       "q": "인프라 관련 품목의 해외영업에서 일반 소비재 수출과 차별화되는 점은 무엇인가요?",
+       "hint": "기술 표준 인증, 프로젝트 단위 계약, 긴 납기 사이클"
+      },
+      {
+       "q": "수요 급증으로 생산 설비 증설이 이뤄질 때 SCM 부서와 영업 부서 간의 협업 포인트는?",
+       "hint": "생산 캐파와 수주 목표 간의 싱크로율 맞추기 및 납기 준수"
+      }
+     ],
+     "unverified": []
+    }
+   ],
+   "interview": [
+    {
+     "topic": "K-뷰티 신규 기업 5년 수출 지속률은 28.8%",
+     "script": [
+      "최근 'K-뷰티 신규 기업 5년 수출 지속률은 28.8%' 소식에 관심을 갖고 있습니다.",
+      "수출 통계는 품목·지역별 수요 흐름을 보여줍니다.",
+      "해외영업 관점에서 보면 담당 품목과 시장의 증감률을 따로 확인해 영업 기회를 찾아야 합니다.",
+      "그래서 관련 지표와 뉴스를 꾸준히 확인하고 업무에 반영하는 습관을 들이고 있습니다."
+     ],
+     "followups": [
+      "이 이슈가 우리 회사에 미칠 영향은? → 원인, 영향 대상, 대응 방안 순서로 답변",
+      "관련 정보는 어디서 확인하나요? → 신뢰할 출처와 지표 이름을 들어 설명"
+     ]
+    },
+    {
+     "topic": "해운 비수기에도 유럽행 운임 반등…장기계약 협상 영향은",
+     "script": [
+      "최근 '해운 비수기에도 유럽행 운임 반등…장기계약 협상 영향은' 소식에 관심을 갖고 있습니다.",
+      "운임은 선복 공급과 물동량, 지정학 변수에 따라 달라집니다.",
+      "물류·해운 관점에서 보면 운임 부담 주체(Incoterms)에 따라 원가와 납기 협상이 달라집니다.",
+      "그래서 관련 지표와 뉴스를 꾸준히 확인하고 업무에 반영하는 습관을 들이고 있습니다."
+     ],
+     "followups": [
+      "이 이슈가 우리 회사에 미칠 영향은? → 원인, 영향 대상, 대응 방안 순서로 답변",
+      "관련 정보는 어디서 확인하나요? → 신뢰할 출처와 지표 이름을 들어 설명"
+     ]
+    }
+   ],
+   "concept": {
+    "title": "선복(Slot/Capacity)과 장기계약(SC)",
+    "body": "선복(Slot)은 선박 내에 화물을 적재할 수 있는 공간을 의미하며, 장기계약(Service Contract, SC)은 화주와 선사가 일정 기간(통상 1년) 동안 고정된 운임과 물량을 약정하는 계약입니다. 해운 시장의 공급 과잉이나 비수기·성수기 변동에 따라 화주와 물류 담당자는 선복 확보와 물류비 통제를 위해 SC 협상력을 발휘해야 합니다.",
+    "tip": "면접에서 물류비 절감이나 공급망 안정성을 논할 때 '선복 공급 과잉에 따른 SC 협상력 활용'을 언급하면 전문성을 어필할 수 있습니다."
+   }
+  },
   {
    "date": "2026-12-01",
    "mode": "ai",
