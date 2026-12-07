@@ -1,6 +1,237 @@
 {
- "updated": "2026-12-06 11:16",
+ "updated": "2026-12-07 11:24",
  "days": [
+  {
+   "date": "2026-12-07",
+   "mode": "ai",
+   "issues": [
+    {
+     "cat": "sales",
+     "title": "내년 수출 1조 4천억 달러 전망과 반도체 편중",
+     "summary": "한국무역협회 등에서 내년 수출 규모가 1조 4000억 달러에 달할 것으로 전망했다. 이 중 반도체가 수출 성장을 견인할 것으로 분석되고 있다.",
+     "what": "한국의 연간 수출액이 1조 4000억 달러에 이를 것으로 예측되며, 반도체 및 컴퓨터 등 IT 품목이 성장의 핵심 축으로 제시되었다.",
+     "why": "삼성전자, SK하이닉스 등 주요 반도체 기업들의 실적 개선 기대감과 수출 증가세가 주된 요인으로 꼽힌다.",
+     "impact": "해외영업 담당자는 특정 주력 품목에 대한 의존도 및 사이클 변화를 점검해야 하며, 비반도체 품목 영업 시 차별화된 경쟁력 확보와 지역별 포트폴리오 다변화 전략을 세워야 한다.",
+     "tags": [
+      "반도체",
+      "삼성전자",
+      "SK하이닉스",
+      "한국무역협회"
+     ],
+     "sources": [
+      {
+       "name": "뉴시안",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aU3NxWFFZRWFNVzFDRFpwcXdSbzZ6X2V3a0dqbjBRV2N3MlhFTFhod3JrNUwtSlMxdVk5UnlKb1FFdkprV2hCRzdVSkIwNHFEY05aN2drdHhKbk41eFU5NUlFX3FxT25QQzVkYQ?oc=5"
+      },
+      {
+       "name": "핀포인트뉴스",
+       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1GbURCbFRCYWhlS19iVTlfUVlXRWsxanVteHY5VzUxOE55MERhb0lFVHI2ZVVDSGphaXFGajZfZk5pMzBWMmJveG05Vk4wNFlQN0NaTmdTWjhCNWVqN1dTR2Y1WVdUUmY4STYySzE3Uk9MZ0s4NWU00gF3QVVfeXFMTUZtREJsVEJhaGVLX2JVOV9RWVdFazFqdW14djlXNTE4TnkwRGFvSUVUcjZlVUNIamFpcUZqNl9mTmkzMFYyYm94bTlWTjA0WVA3Q1pOZ1NaOEI1ZWo3V1NHZjVZV1RSZjhJNjJLMTdST0xnSzg1ZTQ?oc=5"
+      },
+      {
+       "name": "news.sbs.co.kr",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9UQktQWjNnb3o2cFBMOThjY1RzNm1sUzA5YmIyZnk1bWhNSnVmYWc2QTQzc3NzU1NMeHVUbzA5eU4xcUFiVzBYTDcyS2NJZW8yVXBuOXlOMW1zT0Z5d25wWnI1Zy1vZw?oc=5"
+      }
+     ],
+     "questions": [
+      {
+       "q": "국가 수출 지표가 특정 품목에 편중되어 있을 때, 비주력 산업의 해외영업 담당자로서 어떻게 목표를 수립하시겠습니까?",
+       "hint": "거시 지표에 일희일비하기보다 목표 시장의 틈새 수요를 발굴하고 현지 맞춤형 제품 및 가격 정책으로 점유율을 방어하겠다고 답변합니다."
+      },
+      {
+       "q": "반도체 호조로 인한 수출 확대가 원화 가치에 미치는 영향과 영업 전략을 연결해 설명해 보세요.",
+       "hint": "수출 호조로 원화 강세가 나타날 경우 수출 가격 경쟁력이 약화될 수 있으므로 결제 통화 다변화 및 비가격 경쟁력 강화 방안을 제시합니다."
+      }
+     ],
+     "unverified": []
+    },
+    {
+     "cat": "sales",
+     "title": "미국 관세 및 각국 통상 규제 포위망 심화",
+     "summary": "미국의 고율 관세 압박, 유럽연합의 쿼터, 일본의 반덤핑 등 글로벌 통상 규제가 강화되고 있다. 기업들은 공급망 재편과 관세 위험 관리에 직면하고 있다.",
+     "what": "수출 1조 달러 시대를 맞이했으나 미국 관세 위험, EU 쿼터 규제, 일본 반덤핑 등 무역 보호주의 장벽이 가시화되고 있다.",
+     "why": "미국의 자국 내 공장 유치 압박 및 주요국들의 자국 산업 보호 중심 무역 정책이 강화되었기 때문이다.",
+     "impact": "해외영업 직무에서는 계약 체결 시 통상 규제 및 관세 변동 리스크를 반영한 계약 조항(Incoterms 및 세금 부담 주체)을 면밀히 검토하고, 현지 공급망 거점과의 연계를 고려해야 한다.",
+     "tags": [
+      "미국관세",
+      "공급망",
+      "통상규제",
+      "반덤핑"
+     ],
+     "sources": [
+      {
+       "name": "한국세정신문",
+       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BcGtYWHhHalRsV2E1OHRLZmNBcm9oNEFpTWpTNXVXS00tamt1eTB0c3gxNnpoRXpOdVhrZkRNUmo4aERGWHpJZ0ZtU1hIYUhuSVJyaHk5YmxXZTBSOW9na3VMSE9TczA?oc=5"
+      },
+      {
+       "name": "서울경제",
+       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8yT2V5bWwxaEo3ZnhpSnlBTEZ5WE55QkxkSVU5WnpNVlJUVjU3Y2hOaXh5OHA2U29Yc3NyVXAwN0lTTk1mS2VIYjhubmVVbU5QeWfSAVNBVV95cUxOMnh4RWgwMHRQb2VJVGM3QTNhWjIwbXNHNmkxUkozbTN6U2dZODlGRko5V2ZyT2d6cGx5Tl8yNGhqbWRYVmFmNUpVZGZnZ1I1LXU2RQ?oc=5"
+      },
+      {
+       "name": "아이뉴스24",
+       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9oSTYxUFdyaUVOLVBwbnhqV21VdF9GME4zaDNmbFJvSlgtVXVZeTVGdXZVSWxiWmR3Ql9kb1prU1MyQzJfNWlnTGlONA?oc=5"
+      }
+     ],
+     "questions": [
+      {
+       "q": "바이어가 미국 관세 인상을 이유로 판가 인하를 요구한다면 어떻게 대응하시겠습니까?",
+       "hint": "원산지 관리 기준 충족 여부를 점검하고, 단가 인하 대신 장기 계약이나 물량 조정을 통한 상호 이익 절충안을 제시하겠다고 설명합니다."
+      },
+      {
+       "q": "해외영업 담당자 관점에서 글로벌 공급망 규제에 대응하기 위해 평소 어떤 데이터를 모니터링해야 할까요?",
+       "hint": "주요 타깃국의 관세율 변경, 수입 쿼터 소진율, 반덤핑 조사 개시 공고 등을 정기적으로 추적하겠다고 답변합니다."
+      }
+     ],
+     "unverified": []
+    },
+    {
+     "cat": "sales",
+     "title": "원·달러 환율 변동성 및 하향 안정화 전망",
+     "summary": "미국 고용 지표 및 통화 정책 영향으로 원·달러 환율이 1310원대 지지선을 시험하며 하락세를 보였다. 반도체 수출 호조 등으로 내년 환율이 1200원대로 내려갈 수 있다는 관측도 나온다.",
+     "what": "미국 긴축 경계감 속에서도 고용 쇼크와 수출 개선 전망이 맞물리며 원·달러 환율의 하락 압력이 커지고 있다.",
+     "why": "달러 약세 요인과 함께 한국 반도체 수출 개선으로 인한 원화 수요 확대 전망이 작용했기 때문이다.",
+     "impact": "해외영업 실무에서는 원화 절상 시 환차손이 발생하거나 원화 환산 매출이 줄어들 수 있으므로, 결제 시점 분산 및 선물환 계약 등 환헤지 전략 수립이 요구된다.",
+     "tags": [
+      "환율",
+      "달러약세",
+      "반도체",
+      "외환"
+     ],
+     "sources": [
+      {
+       "name": "이데일리",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMnNVRVNQZmJCMWFodXM0elZmTnJ3S3BEZzN3ZHhQUkZZV0dfQmJHOExQM0JIaFhNSWtUaVV3NnJPcUl1UUszN2xKMjRrb0JYVzlSUXFaVnQyNFlSSGN0YmI5Sk9RaGR0cHRWWThWcFpfRmxJaVpSMjB1Ry04MmpyUw?oc=5"
+      },
+      {
+       "name": "아주경제",
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA1VFF6aFBTMUNId19JZEVGSTYxUW9ScmtrTmtpN0Qtcy1yc3c3NjZpcm5rWmdxNXJJOTY4eUdXbGg0cVk0d2wyRWVyb19xOFBVYkRWRURzRDdTd9IBWEFVX3lxTE0wNkRjZGRFSG9RN0g1OU80NUJMYUFXQi1DcGRGYkJnUV9SUTN6X2tvakhpRXVzamh2QzR6TkRfWUFQRFVGakE2WXdaYUZJZkhWei1NYjV1NjE?oc=5"
+      },
+      {
+       "name": "팩트인뉴스",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9CUXlfb3RHTEtMaTNmVG9aZUU1Y0dLczFPNWl2S1MwbTA0U3lFTkNmWDRHejNySUh0M2tKOGx6cThVaUdiVkZJQlNJZDdEcXRtS2dNaVBXdU0wdFVYektDRUl1Y0lUaDNzM3U0TTliemrSAXRBVV95cUxOazRDelRLbGpaV3pLV2xzTjQwYmIzbUU0QTBOQ3MyZFp3MThaeTNMbTdDdTlLMEQwNEUxMWR3d01SNHN4aUpBeEtkbVN4c0MxcTJNeU1Bd1BNNl9Dcl9WcmdBcHQ3VTNMcFQ0U0I5VFhwYUNpZw?oc=5"
+      }
+     ],
+     "questions": [
+      {
+       "q": "원·달러 환율이 1300원대에서 1200원대로 하락할 때 신규 수주 계약 시 단가 산정을 어떻게 하시겠습니까?",
+       "hint": "예산 환율을 보수적으로 책정하고 바이어와 환율 변동 연동 조항(Currency Adjustment Factor 등)을 협의하겠다고 답변합니다."
+      },
+      {
+       "q": "환위험 관리를 위해 영업 부서가 재무 부서와 협업해야 하는 부분은 무엇이라고 생각합니까?",
+       "hint": "수금 일정(Cash Inflow)을 사전에 정확히 공유해 전사 차원의 외환 네팅 및 환헤지 실행을 돕는 역할을 강조합니다."
+      }
+     ],
+     "unverified": []
+    },
+    {
+     "cat": "log",
+     "title": "항만 체선 지속과 해상운임 강세 장기화",
+     "summary": "항만 체선 현상이 지속되며 고운임 시황이 내년 1분기까지 이어질 전망이다. SCFI와 BDI 등 주요 해운 지표가 동반 상승하며 해운사 실적 기대가 커지고 있다.",
+     "what": "주요 항로의 체선 현상과 함께 SCFI 3600, BDI 3200 돌파 등 컨테이너 및 벌크선 운임 지수가 높은 수준을 유지하고 있다.",
+     "why": "항만 혼잡이 해소되지 않는 가운데 특정 항로 운임 상승과 선복 부족 현상이 복합적으로 이어졌기 때문이다.",
+     "impact": "물류 및 SCM 직무는 물류비 상승 압박을 제어하기 위해 선복을 사전에 확보해야 하며, 납기 지연 방지를 위해 리드타임을 재산정하고 대체 항로를 발굴해야 한다.",
+     "tags": [
+      "해상운임",
+      "SCFI",
+      "BDI",
+      "HMM",
+      "팬오션"
+     ],
+     "sources": [
+      {
+       "name": "코리아쉬핑가제트",
+       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5kVXhjS1RUR01TSkxyeHJBQXEyZFBwYjhwbzJZQ3d4Z1BUWXloeHlCRUx1UEhQX2pJTnVEdGlVMDJQalM5ODlqMllxb3pkczg1Mi1MMG9tdm5MNTNOWjAtdzFjbXZfT3M?oc=5"
+      },
+      {
+       "name": "핀포인트뉴스",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBXcC1fOHpSMEE2d1EtV1F3Tm9vLXVpX1NuOFVaQnlINTVMYk5xXzc5Y2htSVE4elBSQl9zNGJxSUV3YUtsNUZKLXNGazgyTTc4eXplQmhRcVRsQTdqM0VKQmI1SDlVNmN5QUZ3OWxTc3RyMzDSAXdBVV95cUxPWllnS1ExdVU0LVdMYWc0Z2NkZlhEc1ZlSTdLcTFUSXBfTWpfcDRqWkVQQnpvWDBNM3lfTWlHR3FBbFBQVWdoOFRWU3lmMEQxU1lRV3FqdEhxTHNhd0tHYXI1M01XdTRMTWxiSEo2eVlzdmFSWkU2VQ?oc=5"
+      },
+      {
+       "name": "쉬핑뉴스넷",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBtTUs3OEFyUXAzSUxycjNZcTFsX2p3WjZRT3pHT0VtVC1mRmRKVVA0bVFobGNPSmItZGFMcV9Od3RMYWJaZ3FVcGdmLXlHc2gyRURfaGdzWXIxZG5peldKejZiVjZwaXFSd3ppR01JNVBhNk0?oc=5"
+      }
+     ],
+     "questions": [
+      {
+       "q": "운임 급등 및 체선 발생 시 화물의 적기 납품(On-Time Delivery)을 위해 물류 담당자로서 취할 조치는 무엇인가요?",
+       "hint": "포워더와의 다변화된 계약을 통한 선복 선확보, 직기항 선편 활용, 안전재고 일수 확대를 유관부서와 협의하겠다고 답변합니다."
+      },
+      {
+       "q": "SCFI와 BDI 지표의 차이점과 각각 어떤 화물의 물류비를 파악할 때 확인해야 하는지 설명해 보세요.",
+       "hint": "SCFI는 컨테이너선 정기선 운임 지표, BDI는 벌크선 부정기선 운임 지표임을 명확히 구분하여 화물 특성에 맞춰 설명합니다."
+      }
+     ],
+     "unverified": []
+    },
+    {
+     "cat": "log",
+     "title": "중소 수출기업 해외공동물류센터 및 물류비 지원 확대",
+     "summary": "KOTRA가 수출 기업의 현지 창고 부담을 덜기 위해 해외공동물류센터 참여기업을 모집한다. 해외 창고가 없는 수출 기업을 대상으로 현지 배송 및 물류비 지원이 이루어진다.",
+     "what": "공공기관이 중소·중견 수출 기업을 위해 해외 현지 창고 확보 및 배송 연계, 최대 1300만 원 규모의 물류비 지원 사업을 전개한다.",
+     "why": "수출 기업들이 독자적으로 해외 물류 거점을 마련하기 어렵고 물류비 부담이 지속되기 때문이다.",
+     "impact": "물류·해외영업 신입 실무자는 자체 인프라가 부족하더라도 정부 지원 물류 인프라를 활용하여 현지 재고 관리 및 납기 단축을 도모하고 비용 효율성을 극대화할 수 있다.",
+     "tags": [
+      "KOTRA",
+      "물류비지원",
+      "해외공동물류센터",
+      "공급망"
+     ],
+     "sources": [
+      {
+       "name": "이데일리",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVHAzbmhEYmhva18xcWE4ZnJtLTlHa1Z2SmJUTlRLaEdCMGE2MHRBQWdDMTd1akFPUkh2emlFLXhkaFRxckpkcFZ4ZEg5UXJFeHpsUUZmdnkwNnJBUzN4VnBIUnRwaTJLTUFNUDVCUHo3T1NlUTRmMWdoWi1QeDNQQQ?oc=5"
+      },
+      {
+       "name": "데일리안",
+       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1TejcwN2RJbEZtLVlBRV85Q200WS1UWEwyYkZyMGV1Y2FIeHk3elZIYmlKamVfOFIteVhlRkRzb1MtUUpjdUlWSGhNN08xVlVLWmNYMEVZYw?oc=5"
+      }
+     ],
+     "questions": [
+      {
+       "q": "자체 해외 창고가 없는 상황에서 현지 고객사의 '단납기 소량 배송' 요구에 어떻게 대처하시겠습니까?",
+       "hint": "KOTRA 해외공동물류센터나 현지 3PL 창고 활용 지원사업을 연계해 거점을 마련하고 재고를 선배치하겠다고 답변합니다."
+      },
+      {
+       "q": "정부의 물류비 지원 사업을 활용할 때 SCM 관점에서 유의해야 할 기준은 무엇인가요?",
+       "hint": "단기적 비용 절감에 그치지 않고 장기적인 물동량 규모와 재고 회전율을 고려해 물류 운영의 지속가능성을 검토해야 한다고 답변합니다."
+      }
+     ],
+     "unverified": []
+    }
+   ],
+   "interview": [
+    {
+     "topic": "[환율 전망] 약달러에도 반등할 이유",
+     "script": [
+      "최근 '[환율 전망] 약달러에도 반등할 이유' 소식에 관심을 갖고 있습니다.",
+      "환율 변동은 수출 대금의 원화 환산액과 수출 마진에 영향을 줍니다.",
+      "해외영업 관점에서 보면 견적 환율 기준, 결제 통화, 환율 변동 조항을 바이어와 미리 점검해야 합니다.",
+      "그래서 관련 지표와 뉴스를 꾸준히 확인하고 업무에 반영하는 습관을 들이고 있습니다."
+     ],
+     "followups": [
+      "이 이슈가 우리 회사에 미칠 영향은? → 원인, 영향 대상, 대응 방안 순서로 답변",
+      "관련 정보는 어디서 확인하나요? → 신뢰할 출처와 지표 이름을 들어 설명"
+     ]
+    },
+    {
+     "topic": "‘체선 여전’ 고운임시황 내년 1분기까지 이어질듯",
+     "script": [
+      "최근 '‘체선 여전’ 고운임시황 내년 1분기까지 이어질듯' 소식에 관심을 갖고 있습니다.",
+      "운임은 선복 공급과 물동량, 지정학 변수에 따라 달라집니다.",
+      "물류·해운 관점에서 보면 운임 부담 주체(Incoterms)에 따라 원가와 납기 협상이 달라집니다.",
+      "그래서 관련 지표와 뉴스를 꾸준히 확인하고 업무에 반영하는 습관을 들이고 있습니다."
+     ],
+     "followups": [
+      "이 이슈가 우리 회사에 미칠 영향은? → 원인, 영향 대상, 대응 방안 순서로 답변",
+      "관련 정보는 어디서 확인하나요? → 신뢰할 출처와 지표 이름을 들어 설명"
+     ]
+    }
+   ],
+   "concept": {
+    "title": "체선료(Demurrage) & 디텐션 차지(Detention Charge)",
+    "body": "체선료(Demurrage)는 화주가 선사로부터 허용받은 무료 보관 기간(Free Time) 내에 항만 터미널에서 컨테이너를 반출하지 못했을 때 발생하는 지체료이다. 반면 디텐션 차지(Detention)는 터미널에서 반출된 빈 컨테이너를 지정된 기간 내에 선사의 야드(CY)로 반납하지 않았을 때 부과되는 연체료를 뜻한다.",
+    "tip": "면접에서 항만 혼잡 기사를 언급하며 '운송 계약 체결 시 포워더 및 선사와 사전에 충분한 프리타임(Free Time)을 확보하는 협상을 진행하여 부대비용 손실을 방어하겠다'는 논리로 활용하기 좋습니다."
+   }
+  },
   {
    "date": "2026-12-06",
    "mode": "ai",
@@ -12320,150 +12551,6 @@
     "title": "수출 네고(Nego, Negotiation/Negotiation of Exchange)",
     "body": "수출 기업이 해외 바이어로부터 받은 대금(외화)을 국내 은행에서 원화로 환전하거나, 신용장(L/C) 조건에 맞춰 매입·추심하는 외환 거래 행위를 의미합니다.",
     "tip": "뉴스에서 '수출 네고 물량 유입으로 환율 상단이 제한되었다'는 표현은, 국내 수출기업들이 벌어들인 달러를 시중에 내다 팔면서 달러 공급이 늘어 환율 상승을 막는 요인으로 작용함을 뜻합니다."
-   }
-  },
-  {
-   "date": "2026-10-06",
-   "mode": "ai",
-   "issues": [
-    {
-     "cat": "sales",
-     "title": "원달러 환율 전망 엇갈림과 수출 영향",
-     "what": "1250원부터 1400원까지 환율 전망이 엇갈리며 1340~1350원대 공방이 이어지고 있습니다.",
-     "why": "미국 장기금리와 고용 지표 변화, 네고 물량 간의 힘겨루기가 복합적으로 작용하고 있습니다.",
-     "impact": "환율 변동성은 수출 가격 경쟁력과 마진에 직접적인 영향을 주므로, 해외영업 담당자는 환율 추이에 따른 유연한 가격 전략과 리스크 관리가 필요합니다.",
-     "tags": [
-      "환율",
-      "원달러",
-      "수출"
-     ],
-     "sources": [
-      {
-       "name": "이데일리TV",
-       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE50bjh3OF9pbHk0bGlSLXpKVTJuOEp4TUpadFc4ejBXbmp1enQ2R01qcEYyMjRuaDZjX2pHZE96WWt4M2otS09qM29acXIxcmFaZjdOT29XNnlFQWhKUkdLb0V6d3NVa3ZJbEw2TkhpQk9KVmJUTlJFMHQxMA?oc=5"
-      },
-      {
-       "name": "edaily.co.kr",
-       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5vSHdySGJTVjhiYTl4NFdJWWpwcEU1cF91WmRHbTdhZ3dXODNVSTYweFNSR2k5ZVpJSWtVRGpHVjJfWVZtSmUtWjhlcElDNmpjM0kwWEhCNS05Z3FtOFJPSEtpbFV1WmVYNFVB?oc=5"
-      },
-      {
-       "name": "서울파이낸스",
-       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9MWm80cHREb1ZNOVduNUlrOENsaGEtaFBJNzgxVzE5alpuZTZzbDZnaUtJT2kzaFFfdGNEX2dCa0VCT01RZTlfTUtzNHJRTjRrREM2V1YzZEJPS0EtVUhFVWJIMjBEdDFKX3c?oc=5"
-      }
-     ]
-    },
-    {
-     "cat": "sales",
-     "title": "K-Food 및 K-뷰티 북미·글로벌 진출과 규제 대응",
-     "what": "K-Food와 K-뷰티 등 주요 소비재의 북미 진출 및 글로벌 표준 선점을 위한 물류 전략 세미나와 수출 테스트베드 확장이 진행 중입니다.",
-     "why": "관세 전쟁과 비관세 장벽 등 무역 규제가 강화됨에 따라 체계적인 현지 진출 전략이 요구되기 때문입니다.",
-     "impact": "해외영업 신입은 단순 판매를 넘어 현지의 비관세 장벽과 규제 표준을 이해하고 대응하는 능력을 길러야 합니다.",
-     "tags": [
-      "K-Food",
-      "K뷰티",
-      "신세계"
-     ],
-     "sources": [
-      {
-       "name": "농수축산신문",
-       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBPWkUwUVFKSDU4S2xpR3QwTjB3OW9jbEl3QkdFc1FJR1VrNWxMaTU5VGo3azQ5M0V5dnJabmRJNktqVkdkSHIyanZ4TmM3QjlwRHB2aWh4ekpJcTVvVjdrLTJzcFBIYlczMzNkYQ?oc=5"
-      },
-      {
-       "name": "newskr.kr",
-       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE02d0VqT0tObmJpcTVBVS1RZFZ4STA3eUhtbjZTaVhqNnJhRExaWDNHbzBQTGU5NS03eWVGZml5LXNMeUltTENXRDM3b0k4TlZtbHZKLVlFMEtlQmgyYVpGOUh5cmZpNjY5MUHSAWpBVV95cUxNNndFak9LTm5iaXE1QVUtUWRWeEkwN3lIbW42U2lYajZyYURMWlgzR28wUExlOTUtN3llRmZpeS1zTHlJbUxDV0QzN29JOE5WbWx2Si1ZRTBLZUJoMmFaRjlIeXJmaTY2OTFB?oc=5"
-      },
-      {
-       "name": "아주경제",
-       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE42eHVqbDR3cTItZ2tqamRPQ0U0X0hwakR5WFM2OHpsRm50TkptWE5sSjRaNVp3UmxseVR6NXpDR0NuT3FPeXN5bHJ2aENVRDlTVzJFZEpCSDjSAVhBVV95cUxONnh1amw0d3EyLWdrampkT0NFNF9IcGpEeVhTNjh6bEZudE5KbVhObEo0WjVad1JsbHlUejV6Q0dDbk9xT3lzeWxydmhDVUQ5U1cyRWRKQkg4?oc=5"
-      }
-     ]
-    },
-    {
-     "cat": "log",
-     "title": "중국 철도 병목 현상과 부산~블라디보스토크 물류비용 변화",
-     "what": "중국 철도의 병목 현상으로 인해 부산~블라디보스토크 구간의 물동량과 운임이 동시에 상승했습니다.",
-     "why": "육상 운송로의 정체가 해상 및 대체 루트로의 물량 집중을 유발했기 때문으로 추정됩니다.",
-     "impact": "물류 SCM 담당자는 예상치 못한 운송 병목에 대비해 대체 운송 경로를 확보하고 물류비 변동에 대응해야 합니다.",
-     "tags": [
-      "부산항",
-      "블라디보스토크",
-      "철도물류"
-     ],
-     "sources": [
-      {
-       "name": "해양통신",
-       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1fQmtvS01McGowTmU4UmRPRHBjWU1fNWhNbTNzWDNRaS1DdTl3ZkllSFRGbGVDVXhKV256VDZWTzdVaGhNRmVOWGJXQnFUV3dBWGwzREdnT1RHSDlRSUFVMw?oc=5"
-      }
-     ]
-    },
-    {
-     "cat": "sales",
-     "title": "수출 증대 속 리스크 다변화를 위한 보험 역할 확대",
-     "what": "수출을 늘리면서 대외 리스크를 분산하기 위해 무역보험 등의 역할 확대가 강조되고 있습니다.",
-     "why": "글로벌 경기 회복이 더디고 환율 및 무역 불확실성이 상존하기 때문입니다.",
-     "impact": "해외영업 직무에서는 대금 미회수 및 계약 불이행 등의 리스크를 방어하기 위해 무역보험 활용 방안을 숙지해야 합니다.",
-     "tags": [
-      "무역보험",
-      "수출리스크"
-     ],
-     "sources": [
-      {
-       "name": "한국보험신문",
-       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RVmg0ZWt2RnpaWFRrQkVPUmRTSWo1S1JsQVNMTGNQWlBFaVNaWmoxRmpueFkwRHZtSmFwdmtGSTlRZWZ2SE1wMFNDUTNLZks2OG5LdVgzTHltQ1lTdUtmdzZZcDltZkRWZU040gFvQVVfeXFMTkRBZUs3SFJ3Qk9LQlltSGp1WUhZTFY3LXVLSnVBMDJBNzlvZHptQVJUb2hkMGx5NVZ5cG16Wk41d3hDY245UXliakd4RTBER09Wa0RsNXcwSlJrb2RqQU01eEltczRuRzdLX0Y5M3hV?oc=5"
-      }
-     ]
-    },
-    {
-     "cat": "log",
-     "title": "해운업 선박 가격 상승 및 초대형 선박 발주 쇄도",
-     "what": "유조선 및 특수 선박의 가격이 최고치를 경신하고 있으며 초대형 선박 발주가 이어지고 있습니다.",
-     "why": "해운 시장의 선종별 수급 불균형과 노후 선박 교체 수요 등이 복합적으로 작용하고 있습니다.",
-     "impact": "선가 상승과 선박 발주 동향은 향후 해상 운임과 선복량에 영향을 주어 장기 물류비 예측에 중요합니다.",
-     "tags": [
-      "해운",
-      "선박발주",
-      "유조선"
-     ],
-     "sources": [
-      {
-       "name": "Vietnam.vn",
-       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMVk5bkI1ZWhRMW5KQmVXeHhWLTVZdEsydFNYQVk2WE9IaGM4LTJvYTZmWk9vU3pNdkUtMm1VRFdlZnAxZnV3MGxRUjVlRWxHbkItQ2t1WjhJSk1WOThnajdrRkFNNVo4cXdzWmUwWUlYbU5tQVJHYWR4eFMzZEg4MnFvNnE3NXBGcm93bE9wR1pob2g5NHdtNnRVTDNVVDFGbkEwS2p4akRkN3JBcEU2WDgxXzJLamZSS0RkVTA0eUcwVDVnYmc?oc=5"
-      }
-     ]
-    }
-   ],
-   "interview": [
-    {
-     "topic": "프랑스·독일, 신속한 EU 무역 대응 조치 제안",
-     "script": [
-      "최근 '프랑스·독일, 신속한 EU 무역 대응 조치 제안' 소식에 관심을 갖고 있습니다.",
-      "공급망 변화는 비용과 납기에 영향을 줍니다.",
-      "해외영업 관점에서 보면 담당 업무에서 어떤 비용·납기 변수가 생기는지 확인해야 합니다.",
-      "그래서 관련 지표와 뉴스를 꾸준히 확인하고 업무에 반영하는 습관을 들이고 있습니다."
-     ],
-     "followups": [
-      "이 이슈가 우리 회사에 미칠 영향은? → 원인, 영향 대상, 대응 방안 순서로 답변",
-      "관련 정보는 어디서 확인하나요? → 신뢰할 출처와 지표 이름을 들어 설명"
-     ]
-    },
-    {
-     "topic": "中 철도 병목에 부산~블라디 물동량·운임 동시 ↑",
-     "script": [
-      "최근 '中 철도 병목에 부산~블라디 물동량·운임 동시 ↑' 소식에 관심을 갖고 있습니다.",
-      "운임은 선복 공급과 물동량, 지정학 변수에 따라 달라집니다.",
-      "물류·해운 관점에서 보면 운임 부담 주체(Incoterms)에 따라 원가와 납기 협상이 달라집니다.",
-      "그래서 관련 지표와 뉴스를 꾸준히 확인하고 업무에 반영하는 습관을 들이고 있습니다."
-     ],
-     "followups": [
-      "이 이슈가 우리 회사에 미칠 영향은? → 원인, 영향 대상, 대응 방안 순서로 답변",
-      "관련 정보는 어디서 확인하나요? → 신뢰할 출처와 지표 이름을 들어 설명"
-     ]
-    }
-   ],
-   "concept": {
-    "title": "비관세장벽 (Non-Tariff Barriers)",
-    "body": "관세 부과 외에 수입을 제한하는 다양한 행정적·기술적 규제를 의미합니다. 통관 절차, 기술 표준, 위생·검역 기준 등이 이에 해당하며 최근 글로벌 무역에서 관세보다 더 까다로운 진입 장벽으로 작용합니다.",
-    "tip": "해외영업 면접에서 '단순히 제품을 파는 것을 넘어 수입국의 인증 및 규격 기준을 충족하는 컴플라이언스 역량이 중요하다'고 어필하면 좋은 점수를 받을 수 있습니다."
    }
   }
  ]
