@@ -1,6 +1,221 @@
 {
- "updated": "2026-12-12 19:57",
+ "updated": "2026-12-13 18:02",
  "days": [
+  {
+   "date": "2026-12-13",
+   "mode": "ai",
+   "issues": [
+    {
+     "cat": "sales",
+     "title": "반도체 수출 호조에 따른 달러 강세 속 원화 강세 현상",
+     "summary": "글로벌 달러 강세 기조 속에서도 반도체 수출 호조로 달러가 유입되며 원·달러 환율이 1320원대 안팎으로 하락세를 보이고 있습니다. 반도체 수출 실적이 환율 공식의 상관관계를 바꾸며 원화 가치를 지지하는 요인으로 작용하고 있습니다.",
+     "what": "미국의 긴축 경계감 및 강달러 환경 속에서도 국내 반도체 수출 호조로 인해 원·달러 환율이 하락하고 원화 가치가 강세를 나타내는 이례적 흐름이 지속되고 있습니다.",
+     "why": "반도체 관련 대규모 수출 결제 대금(달러)이 국내 외환시장으로 유입되면서 달러 공급이 늘어나 원화 강세를 견인하고 있습니다.",
+     "impact": "해외영업 담당자는 원화 강세 전환 시 원화 환산 수출 채권 가치 하락과 가격 경쟁력 약화 가능성에 대비해 결제 통화 다변화 및 환헤지 전략을 점검해야 합니다.",
+     "tags": [
+      "반도체",
+      "환율",
+      "외환시장"
+     ],
+     "sources": [
+      {
+       "name": "산경투데이",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBzRTFxeGxLM2dOZ0U4QXk1c0tfZlIyVG1md21TMWNVeFI5cGFCcTdHZHJlU3NsazFCSlZwTXJZbjZIb2ZQQlZSM3pRZDI0OEl0aE1STkhCSU52UGxWY19DMjRzZGh0d1VLSldOSWNPZVFMOEVi0gF0QVVfeXFMUHNFMXF4bEszZ05nRThBeTVzS19mUjJUbWZ3bVMxY1V4UjlwYUJxN0dkcmVTc2xrMUJKVnBNclluNkhvZlBCVlIzelFkMjQ4SXRoTVJOSEJJTnZQbFZjX0MyNHNkaHR3VUtKV05JY09lUUw4RWI?oc=5"
+      },
+      {
+       "name": "Chosunbiz",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYU9mU1N4NEJ3RlIzbHV3WGVEbmNQM05KU3JZMjA5eTloQnRLaDJfeERKQTQyM3dnUURtLUlSWG9LTnU3QmF5bnppSDV2cDN1NmhyUTBqOGJ0UE04bHlIQmxDRUlHbW5uQmEyR3VkaDBZb2dmcG1aVnlKcDVpUXdfNFJSVHJkUdIBmgFBVV95cUxNWG5vcy1WR20zQ0Q3cFdTOU9qYTdIZDRwUGxBd2lwR2JfNmlJQ0ZsSDd2MGlvNEg2QUdCdFdtTzY3aWdISkxXUUxWeXhBdElJVFZ5MkVyQ3VHVlVYN3cxMnIwU2xMUE1MRHRKM0FyWTFuVzRnakJiVlN0UVBfNlNiSzd4aERzR05zZDQyLVM4MWV1MGlKTTVGN2l3?oc=5"
+      },
+      {
+       "name": "재경일보",
+       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5hVXMwMWJYRmlWNlo3TmFNM2NmdzZVRXI1b2Z6c0ZJVUlocEFWajBKZC11NGJjWjY2Q3k3VHJMemlyTDl0OXhXeFRwdw?oc=5"
+      }
+     ],
+     "questions": [
+      {
+       "q": "달러 강세 국면에서 원화가 예상 밖 강세를 보일 때 해외영업팀은 어떤 가격 및 환관리 전략을 취해야 합니까?",
+       "hint": "원화 강세로 인한 환차손 위험을 통제하기 위해 외화 결제 조건 조정, 선물환 등 환헤지 기법 적용, 현지 통화 연동 가격 정책을 제시합니다."
+      },
+      {
+       "q": "반도체 외 타 제조업 품목의 경우 이번 원화 강세와 원·엔 환율 하락이 수출 경쟁력에 미칠 영향은 무엇입니까?",
+       "hint": "일본 등 경쟁국 통화 대비 원화 가치가 상승하면 가격 민감도가 높은 범용 소비재 및 기계류의 가격 경쟁력이 약화될 수 있음을 지적합니다."
+      }
+     ],
+     "unverified": [
+      "1320"
+     ]
+    },
+    {
+     "cat": "sales",
+     "title": "미국의 '중국 부품 세탁' 지적과 한국차 통상 규제 리스크",
+     "summary": "미국 무역 당국이 한국 자동차 산업의 중국산 부품 우회 수출(세탁) 가능성을 지적하며 관세 압박 카드를 거론하고 있습니다. 이에 따라 국내 완성차 및 자동차 부품 업계의 통상 불확실성이 커지고 있습니다.",
+     "what": "미국 정부 및 무역사기TF가 한국산 자동차에 들어가는 중국산 부품 비중을 겨냥해 원산지 규정 및 우회 수출 제재, 25% 관세 부과 가능성을 압박하고 있습니다.",
+     "why": "미중 공급망 갈등 속에서 중국산 부품이 제3국을 거쳐 미국으로 우회 수입되는 경로를 차단하려는 통상 및 공급망 제재가 강화되고 있기 때문입니다.",
+     "impact": "자동차 및 부품 해외영업 직무는 미국향 수출 제품의 원산지 증명 관리(Rules of Origin)를 강화하고, 통상 규제에 대비한 바이어 협상 및 원가 재산정이 필수적입니다.",
+     "tags": [
+      "자동차",
+      "자동차부품",
+      "미국통상"
+     ],
+     "sources": [
+      {
+       "name": "연합뉴스",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pellHSk1JWm1maGZSc2hLLVVWMERobEl0YjlBQzlScGwtWTVHLVVFd25YME5LMEtTcHBtWUtsRXRnVWR2YV9XanBWSlR0MEJMWUI0ak90UFU0WknSAWBBVV95cUxQc1ZWMDZRUVlLdTBWVDFLM0pHZG14NVNfUkN6bTRWSXFUdUszOGNoYmt3NjNZWEFPQnJJbDRFZ2hlUHhnUE1qU05XTFF6N1hwZHg1YzlaNXdmWWxVaU1aRFM?oc=5"
+      },
+      {
+       "name": "자유일보",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB5el8wbjA4Q29PaXRiVTFxbVNsNE9weEk4M0hCa1hyQmZ4M193STlOeVlKc2FYb09CbDM4cGtOX2VtdFVZLVJ2MW9wR01WakZCNmYxVEMtSUdJeTBRLVZENWk4dUxwUUpfNFpR0gFvQVVfeXFMTUhKZGFsbnhtWmRXSHU0YVF4SThMSGpSWGNuZU9VSnRWRFZjM2VnM3YyUklWMTZndUk3Tk0tNHh0dFV0dTZ6WF90YnRmY3ZGakhpZFkyMHlvaXFRQzhqZjlabmtLYlE5NFE2bmlGMWdn?oc=5"
+      },
+      {
+       "name": "더퍼블릭",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5XN0JSMDZ1aVJxSS1HbERxWnRGQ1M2Y2NFQWIzQTVLM1Z3MGx1eC1EZTFoUVdDcllBaGJBQm85NFRjVXVQRmpEd1FMVzRBaU95UUhHamdwNnhEeHhvd2RxUmpiMmZtN1EyMVlN0gFvQVVfeXFMTlVMZ0tVbUJxWml6VjBHLWd3YUlBMlAyWVNjZzE2UnNnRjItWGZGZHJabFNwN2V1ZUpQM3NlVC0xanB5ZFQyTHQxNXBRWVY2aV9CY3FhbzZJc0hoOEJaQjUtTEJJQ196S09MOU1OOVZj?oc=5"
+      }
+     ],
+     "questions": [
+      {
+       "q": "미국의 원산지 검증 및 우회 수출 압박이 거세질 때 해외영업 신입으로서 통상 컴플라이언스를 어떻게 지원하겠습니까?",
+       "hint": "부품 단계별 원산지 확인서 및 소요원자재명세서(BOM)를 철저히 검증하고 바이어 요구에 맞춘 무역 서류 무결성을 확보하겠다고 답변합니다."
+      },
+      {
+       "q": "통상 관세 리스크 발생 시 주요 해외 완성차 바이어와의 납품 단가 협상을 어떻게 이끌겠습니까?",
+       "hint": "관세 인상 리스크를 분담하기 위한 인코텀즈 조건 조정, 공급망 현지화 로드맵 제시, 대체 조달선 확보 현황 공유를 통해 신뢰를 유지합니다."
+      }
+     ],
+     "unverified": []
+    },
+    {
+     "cat": "log",
+     "title": "중국산 부품 의존도 지적에 따른 자동차 공급망 재편 비상",
+     "summary": "한국 자동차의 중국산 부품 비중이 높은 수준으로 지적되면서 원가 상승과 공급망 관리 비상이 걸렸습니다. 공급망 내 부품 추적성과 공급선 다변화가 핵심 과제로 부상했습니다.",
+     "what": "미국의 부품 원산지 제재 움직임으로 인해 중국산 부품을 다수 사용하는 한국 완성차 및 1·2차 협력사의 공급망 전반에 조달 리스크가 현실화되고 있습니다.",
+     "why": "기존의 원가 절감 중심 중국산 부품 조달 구조가 미국의 무역 규제 가이드라인과 충돌하면서 공급망 재설계가 요구되고 있습니다.",
+     "impact": "물류 및 SCM 직무는 특정 국가에 편중된 소싱처를 분산하고, 원산지 규정을 충족하는 대체 공급망 확보와 운송 리드타임 재설계에 착수해야 합니다.",
+     "tags": [
+      "공급망",
+      "SCM",
+      "자동차부품"
+     ],
+     "sources": [
+      {
+       "name": "공감신문",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9jZHZXb0hfSlN6WjViT3FUeG5Cak8xMTlWMHJnUGVqdDJHblVzbGV3XzNFS1NGazFEVjRqNDhUSWJtU0c4ZXVzellRU21CNEtBbW9YMkhLX28xTEtaeTZtbW1VN0JoeUxH?oc=5"
+      },
+      {
+       "name": "공정뉴스",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBYM3JEQ0RFT3JWa3pTNDFhVk5FRmxkNTBFVzRjVW9hR0lUSmNMekY4R295OGI4Nm9KaTJjUUFmMTFLM0EwcnhfV1RJQlhuekNQY2MwWnNXSkJ1M2NtQ1lMSTJKQXIwZ25B?oc=5"
+      }
+     ],
+     "questions": [
+      {
+       "q": "특정 국가산 원자재·부품에 대한 규제가 발생했을 때 SCM 담당자가 수립해야 할 즉각적인 공급망 대응책은 무엇입니까?",
+       "hint": "대체 소싱처 풀(Dual Sourcing) 사전 가동, 안전재고 확보, 현지화 비율(RVC)을 충족하는 조달 경로 재배치를 언급합니다."
+      },
+      {
+       "q": "공급망 추적성(Traceability) 강화를 위해 물류 프로세스에서 가장 중점적으로 관리해야 할 지표는 무엇입니까?",
+       "hint": "원산지별 입고부터 생산, 완제품 출하까지의 부품별 시리얼/로트 추적 관리 및 선적 서류 데이터의 일치성을 강조합니다."
+      }
+     ],
+     "unverified": []
+    },
+    {
+     "cat": "log",
+     "title": "글로벌 해운운임 3주 연속 상승 및 연중 최고치 경신",
+     "summary": "글로벌 해운운임이 3주 연속 오름세를 기록하며 연중 최고치를 경신했습니다. 선종별 시황 차별화가 진행되는 가운데 장기계약 비중이 높은 선사들은 안정세를 보이고 있습니다.",
+     "what": "글로벌 해상 컨테이너 및 주요 선종의 해운운임이 3주 연속 상승하여 연중 최고치를 기록했습니다.",
+     "why": "해상 물동량 변동성과 항로 불안정성 등 글로벌 물류 수급 불균형이 복합적으로 작용해 운임 인상을 견인하고 있습니다.",
+     "impact": "수출 화물의 물류비 부담이 가중되므로 선복(스페이스)의 조기 확보와 정기선사와의 장기운송계약(SC) 체결을 통한 운임 변동성 완화가 시급합니다.",
+     "tags": [
+      "해운운임",
+      "해운물류",
+      "컨테이너"
+     ],
+     "sources": [
+      {
+       "name": "이데일리",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSldRejVDaS0yeGVreVJna1dWZlQxRXlKWmp0bGRrTThRdkpzZmFOSUpIanJEdktvWjdVa0dTVlVZNXFnb2dRMGZWdDFNd2RCVVdWeFpHNURtTU1iVDZLWU5HOXRPcFExZW9RX0lRRWRfM1FrcXRpTl9KTFVwM1ZvcQ?oc=5"
+      },
+      {
+       "name": "쉬핑뉴스넷",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBRenFGNUh4dEFVTXVkUV95dWNzWmtJQWZHZ3Bmd3ZqZi1BUnd4dzRoV3pCanl2b0oyTnMtR2gxX2ZpSnVyYjVDck5feG5QSFA4LXAtTmNSTWZvM3hKM29QcWdrZDJRTFRSWVQ5VWF1aU5JUzQ?oc=5"
+      }
+     ],
+     "questions": [
+      {
+       "q": "해운운임이 연중 최고치로 치솟는 상황에서 수출 기업의 물류비를 절감하고 선복을 확보하기 위한 방안은 무엇입니까?",
+       "hint": "단기 스폿(Spot) 운임 대신 포워더·선사와의 장기계약 물량 확대, 컨테이너 적재율(CBM 최적화) 개선, 운송 경로 다변화를 제안합니다."
+      },
+      {
+       "q": "해운운임 급등 시 해외 바이어와의 거래조건(Incoterms) 중 CIF와 FOB 중 어느 조건이 수출자에게 유리하며, 그 이유는 무엇입니까?",
+       "hint": "운임 급상승기에는 해상운임 부담과 선복 확보 책임을 바이어가 지는 FOB 조건이 수출자의 운임 변동 리스크를 줄일 수 있다고 설명합니다."
+      }
+     ],
+     "unverified": []
+    },
+    {
+     "cat": "sales",
+     "title": "미국 고율 관세에도 K-변압기 수출 물량 2배 급증",
+     "summary": "미국의 15% 관세 부과 조치에도 불구하고 한국산 변압기 수출이 단가 상승과 함께 물량이 두 배로 늘어나며 역대 최대를 기록했습니다. 전력 인프라 수요 확대가 관세 장벽을 상쇄하고 있습니다.",
+     "what": "미국의 15% 관세 부과에도 불구하고 변압기 단가가 2% 오르고 수출 물량이 2배로 증가하며 사상 최대 수출 실적을 달성했습니다.",
+     "why": "미국 내 AI 데이터센터 확충 및 노후 전력망 교체 등 전력 인프라 슈퍼사이클로 인해 제품 공급 부족 현상이 심화되었기 때문입니다.",
+     "impact": "중전기기 해외영업은 관세 인상분을 납품 단가에 전가할 수 있을 만큼 공급 우위의 협상력을 확보하고, 장기 공급 계약 수주에 집중해야 합니다.",
+     "tags": [
+      "변압기",
+      "전력인프라",
+      "미국수출"
+     ],
+     "sources": [
+      {
+       "name": "아이뉴스24",
+       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4wWWhqOEJwSU9uZTREV1BOTEtWSmMzM2ZsVDdEYk14R2EtV3lvb3ptYjZEWkdQanZTaC04R3VFSXZ4VVRvbDhrLQ?oc=5"
+      }
+     ],
+     "questions": [
+      {
+       "q": "수입국이 15%의 고율 관세를 부과했음에도 수출 물량이 오히려 2배 증가한 원인을 영업적 관점에서 어떻게 분석합니까?",
+       "hint": "극심한 공급 부족과 필수 인프라 수요로 인해 가격 탄력성이 낮아져 관세 부담을 바이어 가격에 전가할 수 있었던 구조를 설명합니다."
+      },
+      {
+       "q": "슈퍼사이클 품목의 수출 영업 시 생산 납기 지연 리스크를 방지하기 위해 고객사와 어떤 계약 조항을 협의해야 합니까?",
+       "hint": "납기 지연 배상금(LD) 조항 완화, 에스컬레이션(원자재가 연동) 조항 반영, 단계별 생산·선적 일정 확약 조항을 제시합니다."
+      }
+     ],
+     "unverified": []
+    }
+   ],
+   "interview": [
+    {
+     "topic": "\"고추참치 떴다\"… 참치캔 수출 역대 최대",
+     "script": [
+      "최근 '\"고추참치 떴다\"… 참치캔 수출 역대 최대' 소식에 관심을 갖고 있습니다.",
+      "수출 통계는 품목·지역별 수요 흐름을 보여줍니다.",
+      "해외영업 관점에서 보면 담당 품목과 시장의 증감률을 따로 확인해 영업 기회를 찾아야 합니다.",
+      "그래서 관련 지표와 뉴스를 꾸준히 확인하고 업무에 반영하는 습관을 들이고 있습니다."
+     ],
+     "followups": [
+      "이 이슈가 우리 회사에 미칠 영향은? → 원인, 영향 대상, 대응 방안 순서로 답변",
+      "관련 정보는 어디서 확인하나요? → 신뢰할 출처와 지표 이름을 들어 설명"
+     ]
+    },
+    {
+     "topic": "중국산 부품 47%…'세탁' 지적에 한국 자동차 원가·공급망 비상",
+     "script": [
+      "최근 '중국산 부품 47%…'세탁' 지적에 한국 자동차 원가·공급망 비상' 소식에 관심을 갖고 있습니다.",
+      "공급망 변화는 비용과 납기에 영향을 줍니다.",
+      "물류·해운 관점에서 보면 담당 업무에서 어떤 비용·납기 변수가 생기는지 확인해야 합니다.",
+      "그래서 관련 지표와 뉴스를 꾸준히 확인하고 업무에 반영하는 습관을 들이고 있습니다."
+     ],
+     "followups": [
+      "이 이슈가 우리 회사에 미칠 영향은? → 원인, 영향 대상, 대응 방안 순서로 답변",
+      "관련 정보는 어디서 확인하나요? → 신뢰할 출처와 지표 이름을 들어 설명"
+     ]
+    }
+   ],
+   "concept": {
+    "title": "원산지 포괄확인서 (Blanket Certificate of Origin)",
+    "body": "동일한 공급자로부터 동일한 물품이 장기간 반복 공급될 때 매 선적마다 원산지 증명서를 발행하지 않고, 최장 1년 이내의 기간을 정해 원산지 판정 사실을 일괄 증명하는 서류입니다. FTA 특혜관세 적용이나 우회 수출 방지 검증 시 원재료 및 부품의 원산지 추적성을 입증하는 핵심 통상 문서로 활용됩니다.",
+    "tip": "면접에서 미국 등의 우회 수출 규제나 FTA 원산지 사후검증 대응 방안을 물을 때, 1차 및 2차 협력사로부터 정확한 원산지 포괄확인서를 사전에 수취·관리하는 컴플라이언스 체계가 공급망 리스크 예방의 기본임을 강조하십시오."
+   }
+  },
   {
    "date": "2026-12-12",
    "mode": "ai",
@@ -12465,227 +12680,6 @@
     "title": "네고(Negotiation / 네고시에이션)와 환전·환헤지",
     "body": "무역 실무에서 '네고(Nego)'란 수출업자가 선적 서류를 은행에 제시하여 대금을 추심하고 환전을 받는 행위를 주로 뜻합니다. 환율이 하락하는 국면에서는 수출기업들이 달러를 원화로 바꾸는 네고 물량이 시장에 나오면서 환율 하락 압력을 가중시키기도 하며, 수출 기업의 실적에 직접적인 영향을 미칩니다.",
     "tip": "신입 면접 시 '수출업체 네고 물량'이라는 기사 표현이 나오면, 수출로 벌어들인 달러를 시장에 매도하여 원화로 환전하는 행위로 이해하고 있음을 어필하세요."
-   }
-  },
-  {
-   "date": "2026-10-12",
-   "mode": "ai",
-   "issues": [
-    {
-     "cat": "sales",
-     "title": "코트라 지원 기업, 미국 관세 5200만 달러 환급 수령",
-     "summary": "코트라의 지원을 받은 48~50여 개 국내 수출 기업이 미국으로부터 5200만 달러 이상의 관세를 환급받았습니다. 다만 일부 기업의 미수령 문제나 상담 급감 등 실질적 사후 지원 강화 필요성도 함께 제기되었습니다.",
-     "what": "대미 수출 기업들이 무역 유관기관(코트라) 지원을 통해 과오납되거나 환급 가능한 미국 관세를 돌려받는 성과를 냈습니다.",
-     "why": "복잡한 현지 통관 규정 및 관세 제도 속에서 정부 기관의 컨설팅 지원이 실질적인 비용 회수로 연결되었기 때문입니다.",
-     "impact": "해외영업 담당자는 단순 제품 수주에 그치지 않고, 통관 및 관세 리스크를 철저히 관리하여 숨은 영업이익을 방어하는 관세환급(Drawback) 절차의 중요성을 체감하게 됩니다.",
-     "tags": [
-      "KOTRA",
-      "관세청",
-      "무역협회"
-     ],
-     "sources": [
-      {
-       "name": "연합뉴스",
-       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBGWG1oVHhCbHMwb204VTZuUlNiSWpQVlA0bHktRTUySzI5RXM5aUYyWFo3VW9sNkxVSjlxTURoUFNIV29ZeGtmd1FsRklreUJoZ0NHVVNLRnZkczdHRnpUdtIBYEFVX3lxTFBGWG1oVHhCbHMwb204VTZuUlNiSWpQVlA0bHktRTUySzI5RXM5aUYyWFo3VW9sNkxVSjlxTURoUFNIV29ZeGtmd1FsRklreUJoZ0NHVVNLRnZkczdHRnpUdg?oc=5"
-      },
-      {
-       "name": "https://www.entv.kr/",
-       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA4aEJtX0ltVk04YklBbms5bXJVQ3dHRGpYelZvaFhYaUR6U18tNmhuZDNERUdETVNoanlLaGdvT0Vwa2tHTV9MRVhEa2U1SEl5b0lQX3BCS3B4TVhJeVhjZHpnS1o?oc=5"
-      },
-      {
-       "name": "중앙뉴스타임스",
-       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBST1paOFR3OEFpLXFHaS10MDVXdjQ1VklvQ2hhU1p0aXJlVzJFbXRTUGlDU2NBMzhMeEFkRzZTODM0SXBCcFBLTHB3QXBORWh3MHhCeEdYUjQ1UjJOSDNJVElTYjE?oc=5"
-      }
-     ],
-     "questions": [
-      {
-       "q": "해외영업 실무에서 관세 환급이나 통관 규정 모니터링이 수익성에 어떤 영향을 미치나요?",
-       "hint": "관세는 수출 단가 및 마진과 직결되므로 규정 준수와 환급 제도를 활용해 불필요한 비용 누수를 막는 방어적 수익 창출이 중요함을 설명합니다."
-      },
-      {
-       "q": "현지 수입 규제나 관세 장벽이 높아졌을 때 영업 담당자로서 어떻게 대처하겠습니까?",
-       "hint": "코트라 등 유관기관 지원 사업을 신속히 파악하고, 바이어와의 인코텀즈 계약 조건 재검토나 통관 코드(HS Code) 최적화를 검토하겠다고 답합니다."
-      }
-     ],
-     "unverified": [
-      "5200"
-     ]
-    },
-    {
-     "cat": "sales",
-     "title": "K-소스 및 K-푸드 수출 역대 최대치 경신",
-     "summary": "한국의 매운맛과 감칠맛을 앞세운 K-소스 수출이 역대 최대치를 경신하며 2년 연속 4억 달러 돌파가 유력해졌습니다. 라면 등 가공식품 분야에서도 내수 부진을 수출 호조로 상쇄하는 흐름이 뚜렷합니다.",
-     "what": "K-소스와 라면 등 K-푸드 품목이 글로벌 시장에서 큰 호응을 얻으며 수출 기록을 새로 쓰고 있습니다.",
-     "why": "글로벌 한류 확산과 함께 한국 식문화에 대한 현지 소비자 수요가 증가했기 때문입니다.",
-     "impact": "식품 및 소비재 해외영업 담당자는 현지 유통망 다변화와 함께 문화적 트렌드를 제품 포지셔닝에 적극 결합하는 마케팅 영업 역량을 강화해야 합니다.",
-     "tags": [
-      "K푸드",
-      "식품가공",
-      "라면"
-     ],
-     "sources": [
-      {
-       "name": "파이낸셜뉴스",
-       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE91X0s1WHlwdHprR25TYzd4LUdSQ1BBMjh0a25ZOEp0YVBmUDVmUFpXbmlGNzl3REptck96VXpOQ1RXM21VU3g5MWNySTVEMUU4c3d3aWtBdWgxQQ?oc=5"
-      },
-      {
-       "name": "파이낸셜뉴스",
-       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1EVmt5MlRFYWU4VklUYlVzZ2VZTlJGX1Zlc3hXbkFDUjA2QzRLbndEdDVUOEtKSXkwTnh2TnkwRUZFbUhWU0MwaF83dWNHVHBTd3hhcGxjRmZKdw?oc=5"
-      },
-      {
-       "name": "국민기자뉴스",
-       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1SOVFRUVZPVnp2b1lhbk5BYjZhUFFaLUtzYjlRd01pWS1ZUUI3b2ZZdTBLZ1BUekJ3c2R2VDE3OEVfR3dZU1lya3pxSkZBeUZSVVQ3V1g0VWRFVVNXQjZGbHN2aXZBV1HSAWdBVV95cUxNUjlRUVFWT1Z6dm9ZYW5OQWI2YVBRWi1Lc2I5UXdNaVktWVFCN29mWXUwS2dQVHpCd3NkdlQxNzhFX0d3WVNZcmt6cUpGQXlGUlVUN1dYNFVkRVVTV0I2Rmxzdml2QVdR?oc=5"
-      }
-     ],
-     "questions": [
-      {
-       "q": "특정 K-콘텐츠 열풍으로 급성장한 품목의 수출 지속성을 담보하려면 어떤 영업 전략이 필요한가요?",
-       "hint": "단기적 유행에 그치지 않도록 현지 주류 오프라인 유통 채널(대형마트 등)에 안정적으로 입점하고 현지화 레시피를 제안해야 함을 강조합니다."
-      },
-      {
-       "q": "신규 해외 시장에 K-푸드 제품을 수출할 때 가장 먼저 점검해야 할 요소는 무엇입니까?",
-       "hint": "해당 국가의 수입 식품 안전 규제, 라벨링 요건, 첨가물 기준 등 비관세 장벽과 유통 기한 관리를 위한 물류 조건을 점검하겠다고 답변합니다."
-      }
-     ],
-     "unverified": []
-    },
-    {
-     "cat": "sales",
-     "title": "원·달러 환율 변동성과 지정학 리스크, 수출 기업 이익률 핵심 변수",
-     "summary": "원·달러 환율이 1330원대에서 등락을 보이며 미국 물가 및 금리 정책에 주목하고 있는 가운데 지정학 리스크와 고환율 장기화가 내년 수출 기업 영업이익률을 가를 변수로 꼽힙니다. 반도체 수출 호조에 따른 달러 유입 등 환율 변동 요인이 복합적으로 작용하고 있습니다.",
-     "what": "지정학 리스크와 환율 변동성 확대가 수출 기업들의 영업이익률과 채산성에 직접적인 영향을 미치고 있습니다.",
-     "why": "미국 거시경제 지표 발표, 금리 정책 전망, 글로벌 분쟁 등 복합적인 대외 불확실성이 지속되고 있기 때문입니다.",
-     "impact": "해외영업 담당자는 계약 체결 시 환율 변동 리스크를 헤지하기 위해 결제 통화 다변화나 환변동 보험 등 금융적 대응 방안을 면밀히 고려해야 합니다.",
-     "tags": [
-      "외환",
-      "반도체",
-      "현대로템"
-     ],
-     "sources": [
-      {
-       "name": "www.thefairnews.co.kr",
-       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBuNEhMOGZFOWdFUW9ydDE3U3d6OXVSVkRxbDlzdWFSRmd5N29IQ2RkQ0RsRHA3a1g3NDE0SUhKdUlORmt3d0RaUXBoOXR0UWVVLXdkX3ZFNGhBM2dfSHZoTkNxTS1WajB0c19LbUxiMnk?oc=5"
-      },
-      {
-       "name": "이데일리",
-       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNnVZNm96R2c1UlAzMjRvMmVSS2RtaG15bVNxTUNZR0x1Uk5JeVVSZmpvU0JvbkxQSFVqbkRFaVEyUVk0eEtla3RFWnU1elUzVHRwUzZmc3htRTJ4U00zc0pJUVdtaFBrS2FrQkk3a0pDeHZhamhNR1gyamFVNVI0dw?oc=5"
-      },
-      {
-       "name": "블루밍비트",
-       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0zOS04NEVhUHNwTXlxWmpTVlduWFlBVGVyOHJyN20zd2RKdFJLeWxfUHBfTFJ3dWlpS3cwWVUwVDVMN0NISUdXRWRyNThFcW43?oc=5"
-      }
-     ],
-     "questions": [
-      {
-       "q": "원·달러 환율 하락(원화 강세) 국면에서 해외영업 수주 경쟁력을 유지하기 위한 방안은 무엇인가요?",
-       "hint": "가격 경쟁력 약화를 극복하기 위해 납기 단축, 품질 및 AS 등 비가격 경쟁력을 강조하고 원가 절감 노력을 병행해야 함을 제시합니다."
-      },
-      {
-       "q": "지정학 리스크로 인해 수출 대금 결제나 운송에 차질이 우려될 때 어떻게 대응하시겠습니까?",
-       "hint": "안전한 결제 조건(L/C 등) 활용 비중을 높이고 바이어와의 긴밀한 소통으로 대체 운송 루트 및 비상 플랜을 선제적으로 수립하겠다고 말합니다."
-      }
-     ],
-     "unverified": [
-      "1330"
-     ]
-    },
-    {
-     "cat": "log",
-     "title": "해상운임 상승과 중국발 자동차 물동량에 해운·물류사 3분기 순항",
-     "summary": "해상운임 상승과 중국 완성차 운송 수요 등에 힘입어 HMM과 현대글로비스 등 주요 해운·물류 기업의 3분기 실적이 호조세를 보일 전망입니다. 글로벌 공급망의 지정학적 요인과 해상 운임 변동이 물류 시장 전반을 견인하고 있습니다.",
-     "what": "해상 운임 상승과 특수 화물(자동차 등) 물동량 확대로 주요 원양 해운 및 물류 대기업의 3분기 실적이 개선되고 있습니다.",
-     "why": "글로벌 지정학적 불안으로 인한 항로 우회 등 공급망 경색과 특정 지역의 완성차 수출 물동량 확대가 운임을 지지했기 때문입니다.",
-     "impact": "물류 및 SCM 담당자는 급등락하는 해상운임 속에서 장기 선복(Space)을 사전에 확보하고 물류 원가 상승분을 최소화하는 최적 운송 포트폴리오를 짜야 합니다.",
-     "tags": [
-      "HMM",
-      "현대글로비스",
-      "해운"
-     ],
-     "sources": [
-      {
-       "name": "아이뉴스24",
-       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE01ejRiLVE3WWlzbzA3M2JZc2p0R25tc25QbHZPM1BxREZwUnk2emk1SVdqMGlqbTdIM190V0JEMUV3RUVxQTRN?oc=5"
-      },
-      {
-       "name": "중대신문",
-       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5CdkdlZnYwZGdmVnNhRTVIZ25kVTQzUmNCV1lpZGl5WlYyZUNnUnBkd0poeDRNZ1dVWmFaNmd2dzlQNFVpNXVkcjdqOFBGSWR1dHowY29fejFqcFA5NmFlbXhoZmZvMG_SAWtBVV95cUxQVEp0bDRWMUVGdk1jLUJRUHVEdnBXYkxZUlZWZ3hKU1Yza2h0TGxLNml1Um5JZTVGU0FVQmdWTTBvZ2V5ZlhZVWxMQVNfcmp2TG9nRldyem9MUUhtTTlxU1lad2lrYXBTdWg0RQ?oc=5"
-      }
-     ],
-     "questions": [
-      {
-       "q": "해상운임이 급격히 상승할 때 화주 입장에서 취할 수 있는 SCM 물류비 절감 방안은 무엇인가요?",
-       "hint": "포워더와의 장기계약(SC) 비율 조절, 컨테이너 적재율 극대화, 대체 항로나 복합운송 루트 검토 등을 언급합니다."
-      },
-      {
-       "q": "해운 선사들의 실적 호조가 일반 수출 기업 물류 담당자에게는 어떤 의미를 갖나요?",
-       "hint": "선사의 수익 증대는 화주의 물류비 부담 증가 및 선복난을 의미할 수 있으므로 일정 관리와 운임 모니터링 역량이 더욱 중요해집니다."
-      }
-     ],
-     "unverified": []
-    },
-    {
-     "cat": "log",
-     "title": "항만 공공데이터와 AI 기술 결합한 선박 출항시간 예측 서비스 출시",
-     "summary": "인천항만공사가 공공데이터를 개방해 스타트업의 'AI 기반 선박 출항시간 예측 서비스' 출시를 지원했습니다. 항만 운영 데이터가 물류 예측 정확도 제고에 기여할 것으로 기대됩니다.",
-     "what": "항만 공공데이터를 활용한 AI 기반 선박 출항 시간 예측 솔루션이 개발·출시되었습니다.",
-     "why": "항만 정체와 입출항 불확실성을 데이터 기반으로 해소하여 스마트 항만 물류 체계를 구축하기 위함입니다.",
-     "impact": "수출입 물류 및 포워딩 관리자는 입출항 지연으로 인한 체선료(Demurrage/Detention) 리스크를 줄이고 육상 운송과의 연계 스케줄링을 정교화할 수 있습니다.",
-     "tags": [
-      "인천항만공사",
-      "스마트항만",
-      "AI물류"
-     ],
-     "sources": [
-      {
-       "name": "컨슈머타임스",
-       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4zOUZKOFdSOVowYzNPUmYwVHVyc3VtcWJ1M2JSVWc3Qm1MQTJrbVIxVGlvRWNUS1ktZ285YUdfSThDVFc5c2dFbEhTZ25xVk9IdE1CYlNCcEI1ZGJFVjRzNmVONjNIVGp6RGc?oc=5"
-      }
-     ],
-     "questions": [
-      {
-       "q": "선박의 입출항 지연(항만 체선)이 전체 SCM 리드타임에 미치는 영향과 이를 줄이기 위한 방법은 무엇입니까?",
-       "hint": "선박 지연은 후속 내륙 운송과 고객 납기 지연으로 이어지므로 디지털 가시성(Visibility) 솔루션을 통해 사전 대체 스케줄을 잡아야 합니다."
-      },
-      {
-       "q": "물류 프로세스에서 AI 및 공공데이터를 접목할 수 있는 또 다른 영역을 제안해 보세요.",
-       "hint": "창고 재고 수요 예측, 최적 트럭 배차 및 복합운송 경로 탐색 등 데이터 기반 물류 최적화 사례를 제시합니다."
-      }
-     ],
-     "unverified": []
-    }
-   ],
-   "interview": [
-    {
-     "topic": "반도체 수출 호황에…달러 넘치는 외환시장",
-     "script": [
-      "최근 '반도체 수출 호황에…달러 넘치는 외환시장' 소식에 관심을 갖고 있습니다.",
-      "수출 통계는 품목·지역별 수요 흐름을 보여줍니다.",
-      "해외영업 관점에서 보면 담당 품목과 시장의 증감률을 따로 확인해 영업 기회를 찾아야 합니다.",
-      "그래서 관련 지표와 뉴스를 꾸준히 확인하고 업무에 반영하는 습관을 들이고 있습니다."
-     ],
-     "followups": [
-      "이 이슈가 우리 회사에 미칠 영향은? → 원인, 영향 대상, 대응 방안 순서로 답변",
-      "관련 정보는 어디서 확인하나요? → 신뢰할 출처와 지표 이름을 들어 설명"
-     ]
-    },
-    {
-     "topic": "세계 공급망의 물길을 가르며",
-     "script": [
-      "최근 '세계 공급망의 물길을 가르며' 소식에 관심을 갖고 있습니다.",
-      "공급망 변화는 비용과 납기에 영향을 줍니다.",
-      "물류·해운 관점에서 보면 담당 업무에서 어떤 비용·납기 변수가 생기는지 확인해야 합니다.",
-      "그래서 관련 지표와 뉴스를 꾸준히 확인하고 업무에 반영하는 습관을 들이고 있습니다."
-     ],
-     "followups": [
-      "이 이슈가 우리 회사에 미칠 영향은? → 원인, 영향 대상, 대응 방안 순서로 답변",
-      "관련 정보는 어디서 확인하나요? → 신뢰할 출처와 지표 이름을 들어 설명"
-     ]
-    }
-   ],
-   "concept": {
-    "title": "관세 환급 (Duty Drawback)",
-    "body": "관세 환급이란 수출용 원재료를 수입할 때 납부했던 관세 등을 해당 원재료로 만든 물품을 정해진 기간 내에 수출했을 때 되돌려주는 제도, 또는 착오로 과오납된 관세를 사후에 돌려받는 절차를 의미합니다. 수출 기업의 원가 부담을 덜어주고 국제 경쟁력을 높이기 위해 전 세계적으로 널리 활용되고 있습니다.",
-    "tip": "면접에서 '영업이익 방어' 방안을 묻는다면 원가 절감뿐 아니라 인코텀즈 계약에 따른 DDP 거래 시의 관세 환급이나 원재료 수입 후 가공 수출 시 관세 환급 제도를 활용할 수 있음을 언급하면 전문성을 보여줄 수 있습니다."
    }
   }
  ]

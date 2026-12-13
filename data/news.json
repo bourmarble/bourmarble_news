@@ -1,6 +1,388 @@
 {
- "updated": "2026-12-12 19:56",
+ "updated": "2026-12-13 18:01",
  "items": [
+  {
+   "id": "f90d6a18e2",
+   "date": "2026-12-13",
+   "title": "\"고추참치 떴다\"… 참치캔 수출 역대 최대",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBFV1o0Ujh1WElYOFJRYTh4M0laTlU2eUVSb3I4eWpTSll3b0J5TWZSZGMzcXBpb3dOd3BnNmFmRWR0WVU3TkE?oc=5",
+   "source": "매일경제",
+   "cats": [
+    "sales"
+   ],
+   "tags": []
+  },
+  {
+   "id": "f95f1be6bd",
+   "date": "2026-12-13",
+   "title": "글로벌 달러 강세에도 원화 상승…반도체 수출이 환율 끌어내려",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBzRTFxeGxLM2dOZ0U4QXk1c0tfZlIyVG1md21TMWNVeFI5cGFCcTdHZHJlU3NsazFCSlZwTXJZbjZIb2ZQQlZSM3pRZDI0OEl0aE1STkhCSU52UGxWY19DMjRzZGh0d1VLSldOSWNPZVFMOEVi0gF0QVVfeXFMUHNFMXF4bEszZ05nRThBeTVzS19mUjJUbWZ3bVMxY1V4UjlwYUJxN0dkcmVTc2xrMUJKVnBNclluNkhvZlBCVlIzelFkMjQ4SXRoTVJOSEJJTnZQbFZjX0MyNHNkaHR3VUtKV05JY09lUUw4RWI?oc=5",
+   "source": "산경투데이",
+   "cats": [
+    "sales"
+   ],
+   "tags": [
+    "반도체",
+    "외환"
+   ]
+  },
+  {
+   "id": "5b6e1f9eaf",
+   "date": "2026-12-13",
+   "title": "반도체 수출 덕에… 美 달러 강세에도 원·달러 환율 하락세",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYU9mU1N4NEJ3RlIzbHV3WGVEbmNQM05KU3JZMjA5eTloQnRLaDJfeERKQTQyM3dnUURtLUlSWG9LTnU3QmF5bnppSDV2cDN1NmhyUTBqOGJ0UE04bHlIQmxDRUlHbW5uQmEyR3VkaDBZb2dmcG1aVnlKcDVpUXdfNFJSVHJkUdIBmgFBVV95cUxNWG5vcy1WR20zQ0Q3cFdTOU9qYTdIZDRwUGxBd2lwR2JfNmlJQ0ZsSDd2MGlvNEg2QUdCdFdtTzY3aWdISkxXUUxWeXhBdElJVFZ5MkVyQ3VHVlVYN3cxMnIwU2xMUE1MRHRKM0FyWTFuVzRnakJiVlN0UVBfNlNiSzd4aERzR05zZDQyLVM4MWV1MGlKTTVGN2l3?oc=5",
+   "source": "Chosunbiz",
+   "cats": [
+    "sales"
+   ],
+   "tags": [
+    "반도체",
+    "외환"
+   ]
+  },
+  {
+   "id": "c7a1ceb861",
+   "date": "2026-12-13",
+   "title": "달러 강세에도 원화는 왜 강세인가…반도체 수출의 힘",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1neW44VnBLLUQxdUIxSEhtbHU4SWZkbXBSdjZqamI0TElYaUdORlJXWld5a0poRzNtaXNsc1E1X0ZMUHE4YWVVb1FqMVlfR3FMQ1ZfU09xbktZMkE?oc=5",
+   "source": "연합뉴스",
+   "cats": [
+    "sales"
+   ],
+   "tags": [
+    "반도체"
+   ]
+  },
+  {
+   "id": "419b0071b9",
+   "date": "2026-12-13",
+   "title": "원달러 환율이 1320원대에 머무는 이유",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1fUDF5VkNrSEZqbmR0MXVBMFlYeGZjTWNiZ0VVVGxqOFhkTFh3SlF4eUNEUGRmZGFyTTktcl9MT1F5dk1OYWpVMVg2RVBLSzlwTHBiNi1UWWo2and5Vi1oaUFpdFpTRmc3MEd4b3VGd2l3enJoSVZR?oc=5",
+   "source": "www.thecommoditiesnews.com",
+   "cats": [
+    "sales"
+   ],
+   "tags": [
+    "외환"
+   ]
+  },
+  {
+   "id": "8fa21711e1",
+   "date": "2026-12-13",
+   "title": "\"1500원 넘던 게 엊그제인데\"…환율 전망 '대반전' [노정동의 어쩌다 투자자]",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWQ09hZUR3RjJYYk5Xb0xBNEJUdHZFdHFnUUtaY29abU5QX0Qydk83TVJlUUNyRXNFTGNweWNJRVVOUXlJc3d1MzNPRDV1Vkx3elozdjdBYmxrZw?oc=5",
+   "source": "한국경제",
+   "cats": [
+    "sales"
+   ],
+   "tags": [
+    "외환"
+   ]
+  },
+  {
+   "id": "5c8cf50b66",
+   "date": "2026-12-13",
+   "title": "반도체에 원화 ‘나홀로 강세’… 1200원대 환율 전망도 나와",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4yakpSNTdwWnNpVFBZeFF4b3Z3Yi1mNG5KLXQ0SWxpXzhqTDFKU25Pb2EwZjdvd1VkaVd0NGhOT2lIQ0szRlRvNFpsekNGZ2lxTVFuTUdXa05JOHBTT3JTSklOem1PQ2Q1Unc?oc=5",
+   "source": "천지일보",
+   "cats": [
+    "sales"
+   ],
+   "tags": [
+    "반도체",
+    "외환"
+   ]
+  },
+  {
+   "id": "d1d20551db",
+   "date": "2026-12-13",
+   "title": "달러 강세에도 원화 값은 상승…'반도체 달러'가 환율 공식 바꿨다",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GMEtUbEZtOWhKNzNJd1BWVzg3ZElEbi1WNWRaWldUbUd5a3JmMDBobUliSlBxb0NhRmEyWlNwZFRpV1JIVWJ1SDBFODVwNV9jVFJjcUh0elpTVm10ZklfbjhJbVZBc2x0X1pZTA?oc=5",
+   "source": "전국매일신문",
+   "cats": [
+    "sales"
+   ],
+   "tags": [
+    "반도체",
+    "외환"
+   ]
+  },
+  {
+   "id": "d44d29d2ed",
+   "date": "2026-12-13",
+   "title": "달러 강세에도 원화 가치 상승…원·달러 환율 내년 1200원대 진입할까",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9lZ2Y0cUQxTmFVMlhJVnJrZUJaLWNCcjRHbVJmMW4zb1ltdjc4ZWNtUVlMN2JWM2pmTFdDRjJ4bm96MXJPT3E4RU5OejRaNl9GQUpBdTIydWFrd1JxcFF3ajVNYWJkY3Vv?oc=5",
+   "source": "CBC뉴스",
+   "cats": [
+    "sales"
+   ],
+   "tags": [
+    "외환"
+   ]
+  },
+  {
+   "id": "5228cbd5e0",
+   "date": "2026-12-13",
+   "title": "“환율 공식 완전히 깨졌다”…뛰는 달러 위에 날아가는 원화 언제까지",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBvelZ3eEduWUFsTEUwZUVtQjNKOTVyMmlhYzRFNWlpVnJYSUpnZ1BORk9LN0dYc2ZYdGNRYzAwT0tCc2hGb1E?oc=5",
+   "source": "매일경제",
+   "cats": [
+    "sales"
+   ],
+   "tags": [
+    "외환"
+   ]
+  },
+  {
+   "id": "289bf45175",
+   "date": "2026-12-13",
+   "title": "원화도 뛰고 달러도 뛰고…원·엔 환율 19년 만에 최저",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1GSU02UWNUR3BYOVp4Z3lWdjJReHYtbnBwWkI0UVBNVmt6dUE2Ui1Gc0FHRDZSdVk3R1R6SGRwMjR5UE43WjI4LXpBZFVORm4zQ3N1b19DdXo4bnhYVDY5Q2lESlNWU2p3UXpYbUJxUdIBb0FVX3lxTE1GSU02UWNUR3BYOVp4Z3lWdjJReHYtbnBwWkI0UVBNVmt6dUE2Ui1Gc0FHRDZSdVk3R1R6SGRwMjR5UE43WjI4LXpBZFVORm4zQ3N1b19DdXo4bnhYVDY5Q2lESlNWU2p3UXpYbUJxUQ?oc=5",
+   "source": "뉴스로드",
+   "cats": [
+    "sales"
+   ],
+   "tags": [
+    "외환"
+   ]
+  },
+  {
+   "id": "d666ab25f9",
+   "date": "2026-12-13",
+   "title": "1230원 vs 1460원…내년 원·달러 환율 '뜻밖의 변수' [빈난새의 빈틈없이 마켓]",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5zZERFcC1ISktoOEVydjZsVnFnZUlCckR2cHVNRmxJdWdZUHlTVW5DRXFkRUNjX3h2djdsZ1prdVNVZUtfOE5WMVBFRDV2aXR0MEhPbVMzSUFSUQ?oc=5",
+   "source": "한국경제",
+   "cats": [
+    "sales"
+   ],
+   "tags": [
+    "외환"
+   ]
+  },
+  {
+   "id": "5ed3dd05d0",
+   "date": "2026-12-13",
+   "title": "반도체 수출 호조에 달러 강세 속 원화 강세 이어져",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONWUwMTBmc2N3ekZaTEtZUzczRXRaazRLZGpiYUh1RTJIWXMwTnZsekJwYXJaTkdjbi0xdUlJaWF3Ry1ibzhUQkMxN2dycWZDN3NDM3ZIQ0FPZXY2QjJ6d0VpMV94T2oyWTFvdXhTTzNEQkFpdGNSZDBzNlJNLVlaM2sxRmZhWjlBRzJoVGF0Qkd4c2wxLUVnaQ?oc=5",
+   "source": "데일리바이트(DAILY BYTE)",
+   "cats": [
+    "sales"
+   ],
+   "tags": [
+    "반도체"
+   ]
+  },
+  {
+   "id": "37b7d13050",
+   "date": "2026-12-13",
+   "title": "원·달러 환율 1300원대 초반 진입…원화 강세 속 엔화는 약세",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9jU1ZmWFZGRWIybU9OR04wWk9teFQ5ZExzUjdUQ0RON0hUclRVQ0tsNkV6d2VRNTBzV1MtaEtDQzluQzhxRlJuQl9OdVdFTGdXTjh1bnNkNNIBXEFVX3lxTE9hMTI2NVpPUUhQOWlGMUhzd1JWR0RFbE5oYzRvRFB3YUl0QWxjWWM2a0x0akxmZmdSNzRrZGxRclZ5ajV1RksyTWdGVE5MX3dyNHVPVC12Q0pvZmZD?oc=5",
+   "source": "기독일보",
+   "cats": [
+    "sales"
+   ],
+   "tags": [
+    "외환"
+   ]
+  },
+  {
+   "id": "10df4b3c6a",
+   "date": "2026-12-13",
+   "title": "원·달러 환율 1320원대 하락…반도체 수출 호조 영향",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE05RW8xQ2wwQWtqWUdfaVBKRVMyZ3hiakJabFBtSHl2LUcxMTNqNmg4S0ZJeUl5QUl3TUozUkQwTTdJS1p3MDBEM1kxYw?oc=5",
+   "source": "재경일보",
+   "cats": [
+    "sales"
+   ],
+   "tags": [
+    "반도체",
+    "외환"
+   ]
+  },
+  {
+   "id": "d4e508e6db",
+   "date": "2026-12-13",
+   "title": "달러 강세에도 원·달러 환율 하락…상관계수 음수 전환",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5hVXMwMWJYRmlWNlo3TmFNM2NmdzZVRXI1b2Z6c0ZJVUlocEFWajBKZC11NGJjWjY2Q3k3VHJMemlyTDl0OXhXeFRwdw?oc=5",
+   "source": "재경일보",
+   "cats": [
+    "sales"
+   ],
+   "tags": [
+    "외환"
+   ]
+  },
+  {
+   "id": "07fb9a7e75",
+   "date": "2026-12-13",
+   "title": "달러 강세에도 원화값 오른 이유는 반도체 수출",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE04ZDJyMFJJTkMtenRLZUdDNm5WLVZ0a3NycmpwQlliMy1tamYxQ0doZEx0Q20tVm1FV0M3X2U0U2hQTHFlcTF3RGpUMA?oc=5",
+   "source": "재경일보",
+   "cats": [
+    "sales"
+   ],
+   "tags": [
+    "반도체"
+   ]
+  },
+  {
+   "id": "5529504982",
+   "date": "2026-12-13",
+   "title": "달러 강세인데 원화는 웃었다…반도체가 만든 환율 역주행",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1DQTNPUGozY1NTMW43UUxmVldtbEIxWFkzVE9kT3k4TUNZNWlWeFo2aTgycUNFMlZDVlJDUTNqN2lRcW5MNktTdTFQYw?oc=5",
+   "source": "재경일보",
+   "cats": [
+    "sales"
+   ],
+   "tags": [
+    "반도체",
+    "외환"
+   ]
+  },
+  {
+   "id": "336646c320",
+   "date": "2026-12-13",
+   "title": "[이번주 환율] AI 불안·강달러에 제동 걸린 원화 강세…日·유럽 금리 결정 주목",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9vVi0zLVJHWjM4R093ZjFUNjFDc2ZDa1p1VnFKMGx6Yk1lQ0ZRaUlzczdFSnJvYXRRbzhfLVFiOFYxbzJJYk1BaFRIWVZWUmZsY3c0NEJVTzRqaDNacWwwTUkzZkpJTWt2b1lhbGJHWjd1Zw?oc=5",
+   "source": "오피니언뉴스",
+   "cats": [
+    "sales"
+   ],
+   "tags": [
+    "외환"
+   ]
+  },
+  {
+   "id": "6a1fb02cc5",
+   "date": "2026-12-13",
+   "title": "[주간환율전망] 주요국 금리 결정·AI 실적 '고비'···1320대 등락 전망",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9kMUlCb0pUb250bEQtQXhxQ09UYk1QYXp1REpvR2tMQmJVSWNTc3BLY2pRaDJvZU0xemdrZy1ZT3ItU2ZIeTFtQk5iU1FMRGZBbXVyU01GYVFoZ01mUWtDNTU1VUVXV2QwSFE?oc=5",
+   "source": "서울파이낸스",
+   "cats": [
+    "sales"
+   ],
+   "tags": [
+    "외환"
+   ]
+  },
+  {
+   "id": "5c88c23d70",
+   "date": "2026-12-13",
+   "title": "연저점 찍고 반등한 환율…日·유럽 추가 긴축 변수[주간외환전망]",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTlM2MTJEWXpPcGxUMUxKeFd4LXNNUndMZjB5anNITmhWVEIxWkxFY0hPSk03UklScHRyOW5MWjlfOHFFV3VOXzRub0hzSUs4cGlzdXRaWjhEV2hnSTd4eG9acFprRFBKRWk2WktiT2gtcC1SamdpNlJpRFF4Q3NzQQ?oc=5",
+   "source": "이데일리",
+   "cats": [
+    "sales"
+   ],
+   "tags": [
+    "외환"
+   ]
+  },
+  {
+   "id": "a66c1d3c32",
+   "date": "2026-12-13",
+   "title": "원화 강세 속 엔화 약세 지속…원·엔 환율 19년 만에 최저",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5OTXZmVHJKTlhldkU3Y3pyd2w5d3kzelYwMnVrOXo1NjR0YVlpY3N4Yjk5UFBWcFFRMFVuUnFTcHNoR3JLTE5rM0lJV0pZdi1lR1BDXy12R2psUkgwQXVz?oc=5",
+   "source": "MTN 머니투데이방송",
+   "cats": [
+    "sales"
+   ],
+   "tags": [
+    "외환"
+   ]
+  },
+  {
+   "id": "0dee86af70",
+   "date": "2026-12-13",
+   "title": "한국 외환시장, 반도체 수출 호조에 달러 강세에도 원화 상승",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSFlKN0tzWDRVZ0ZOd2xNRk1uMDFHUWlkLXJGOU5OWUJnRTQ4NTdYb3VwcjM3ZW5QbnU3cnFncnRMMmtiVXpBY1l3ZExYcU1WZFBtU0lZZ0RRaVlDeXAtLVhLalhNN0hTdmZUcG9Ra1NORmVrYUlaSlRpRF9yZTRnVEtkQ25COXhmMWFpak1xR2J6MUY2cjNmZzJEVjVFRlRscV9fZXVGbk9ZUTZaRkVkNA?oc=5",
+   "source": "Traders Union",
+   "cats": [
+    "sales"
+   ],
+   "tags": [
+    "반도체"
+   ]
+  },
+  {
+   "id": "b71e964611",
+   "date": "2026-12-13",
+   "title": "미국 '중국 부품 세탁' 지적에 차 업계 긴장…통상 불확실성↑",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pellHSk1JWm1maGZSc2hLLVVWMERobEl0YjlBQzlScGwtWTVHLVVFd25YME5LMEtTcHBtWUtsRXRnVWR2YV9XanBWSlR0MEJMWUI0ak90UFU0WknSAWBBVV95cUxQc1ZWMDZRUVlLdTBWVDFLM0pHZG14NVNfUkN6bTRWSXFUdUszOGNoYmt3NjNZWEFPQnJJbDRFZ2hlUHhnUE1qU05XTFF6N1hwZHg1YzlaNXdmWWxVaU1aRFM?oc=5",
+   "source": "연합뉴스",
+   "cats": [
+    "sales"
+   ],
+   "tags": [
+    "관세·통상"
+   ]
+  },
+  {
+   "id": "41377e255b",
+   "date": "2026-12-13",
+   "title": "美 무역사기TF, 통상 컴플라이언스 가이드라인 재정의",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBYM3JEQ0RFT3JWa3pTNDFhVk5FRmxkNTBFVzRjVW9hR0lUSmNMekY4R295OGI4Nm9KaTJjUUFmMTFLM0EwcnhfV1RJQlhuekNQY2MwWnNXSkJ1M2NtQ1lMSTJKQXIwZ25B?oc=5",
+   "source": "공정뉴스",
+   "cats": [
+    "sales"
+   ],
+   "tags": [
+    "관세·통상"
+   ]
+  },
+  {
+   "id": "80dbe458b5",
+   "date": "2026-12-13",
+   "title": "美 ‘중국 부품 세탁’에 한국차 콕 집어 지적…통상 불확실성 높아져",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB5el8wbjA4Q29PaXRiVTFxbVNsNE9weEk4M0hCa1hyQmZ4M193STlOeVlKc2FYb09CbDM4cGtOX2VtdFVZLVJ2MW9wR01WakZCNmYxVEMtSUdJeTBRLVZENWk4dUxwUUpfNFpR0gFvQVVfeXFMTUhKZGFsbnhtWmRXSHU0YVF4SThMSGpSWGNuZU9VSnRWRFZjM2VnM3YyUklWMTZndUk3Tk0tNHh0dFV0dTZ6WF90YnRmY3ZGakhpZFkyMHlvaXFRQzhqZjlabmtLYlE5NFE2bmlGMWdn?oc=5",
+   "source": "자유일보",
+   "cats": [
+    "sales"
+   ],
+   "tags": [
+    "관세·통상"
+   ]
+  },
+  {
+   "id": "67e2861cf7",
+   "date": "2026-12-13",
+   "title": "[초점] \"한국차, 중국 부품 세탁\"…미국 관세 압박 확대",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBKVld1bGJBU0c3VTgyTW1ST29RSUljY083UHBBbnN1YWllcmpzU0tnWDVVeEVzOXlnUnBoZHI0dGVmbUJSdWZYamlDNFMya3RCc1NHZ0QtV09nQkhULXBPRjQxT2xmUkU?oc=5",
+   "source": "자본시장뉴스",
+   "cats": [
+    "sales"
+   ],
+   "tags": [
+    "관세·통상"
+   ]
+  },
+  {
+   "id": "fbf6225a81",
+   "date": "2026-12-13",
+   "title": "美, 한국 자동차 겨냥 “중국산 부품 세탁”…25% 관세 카드 꺼냈다",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5XN0JSMDZ1aVJxSS1HbERxWnRGQ1M2Y2NFQWIzQTVLM1Z3MGx1eC1EZTFoUVdDcllBaGJBQm85NFRjVXVQRmpEd1FMVzRBaU95UUhHamdwNnhEeHhvd2RxUmpiMmZtN1EyMVlN0gFvQVVfeXFMTlVMZ0tVbUJxWml6VjBHLWd3YUlBMlAyWVNjZzE2UnNnRjItWGZGZHJabFNwN2V1ZUpQM3NlVC0xanB5ZFQyTHQxNXBRWVY2aV9CY3FhbzZJc0hoOEJaQjUtTEJJQ196S09MOU1OOVZj?oc=5",
+   "source": "더퍼블릭",
+   "cats": [
+    "sales"
+   ],
+   "tags": [
+    "자동차",
+    "관세·통상"
+   ]
+  },
+  {
+   "id": "8ce7a820cd",
+   "date": "2026-12-13",
+   "title": "중국산 부품 47%…'세탁' 지적에 한국 자동차 원가·공급망 비상",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9jZHZXb0hfSlN6WjViT3FUeG5Cak8xMTlWMHJnUGVqdDJHblVzbGV3XzNFS1NGazFEVjRqNDhUSWJtU0c4ZXVzellRU21CNEtBbW9YMkhLX28xTEtaeTZtbW1VN0JoeUxH?oc=5",
+   "source": "공감신문",
+   "cats": [
+    "log"
+   ],
+   "tags": [
+    "자동차"
+   ]
+  },
   {
    "id": "532c0e2f67",
    "date": "2026-12-12",
@@ -241,6 +623,70 @@
    "tags": [
     "관세·통상"
    ]
+  },
+  {
+   "id": "ce9a1fc834",
+   "date": "2026-12-12",
+   "title": "기아·삼성전자·LG전자·포스코, 멕시코 생산기지 새 관세 변수",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9UbHV2eGd6ZmZWQjY3N2lFQkFwaVp5dW9teEQzX2w4dlNzbENaMHFTTEM3Wk1vZENEZXQ0SFhxTVNTdVNZaDIzWW1pa1V4VkJyVWktYjE1cUt2eFhwY1MtTdIBb0FVX3lxTE8ySDBvMmJqWjFTVFZOa2lYMWZyQjhUNnZtQVFsOFNPeThNSjdiRGZQUTRlVWx6Q2NYd193Vlc1X2xmZ2FlNXpNREJwS2p1V0hSaGVQNUVCRFRreDR6eGtObFMtR211bmw5ZWFsallqWQ?oc=5",
+   "source": "토요경제",
+   "cats": [
+    "sales"
+   ],
+   "tags": [
+    "관세·통상"
+   ]
+  },
+  {
+   "id": "9fc2060bc0",
+   "date": "2026-12-12",
+   "title": "“싸구려 중국산 부품으로 미국 위협”…美 무역대표부 이번엔 韓 자동차 저격, 왜?",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBiUGRfT0o5c1RRbWxpU1NjOG00cE9mVnFZc19UOUZLbVltelRwbmV0cFRlSUxtNGtaeHpwRkNnUFJOTU8yaHc?oc=5",
+   "source": "매일경제",
+   "cats": [
+    "sales"
+   ],
+   "tags": [
+    "자동차"
+   ]
+  },
+  {
+   "id": "3247b305fa",
+   "date": "2026-12-12",
+   "title": "브라질 의회 '빅테크 과세안' 최종 승인…美와 통상 갈등 예고",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBmdTlfR0NkR1AwMVpkLWs5ckE4Wl94U29uUkhWRGpWaFdwN2FSRnQxTERXTnVJcXljdEM4Y0Fxb01VNTdPX3NYVzhwbW13M1ViT2FLM3p1SXU0MFBpd2pCNEtEMA?oc=5",
+   "source": "조세금융신문",
+   "cats": [
+    "sales"
+   ],
+   "tags": [
+    "관세·통상"
+   ]
+  },
+  {
+   "id": "a82664c5cc",
+   "date": "2026-12-12",
+   "title": "美, 수입배터리 등 국가안보 조사 착수…對중국 추가관세 포석",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8xNFhwNXBRVFcwbHdJM29mYU9fWHYzWFFjTDlSazlvQVFmS2t5SUNPY0pIWWJIeGFTVlNGbUZ1NEw2YXdNS25yNTVCRXcwRnZlSjBFbHQ5bzkxUkHSAWBBVV95cUxORmJxNnZIblY1MnhqRWcxZllMRDdmaFJrMzM3a29BT1hsNmNYUGh6UVU3b2x6NWVpR3l3cTBFLWNKd1I5cVZYRi1kUnlYNjhlZGtBMWVRdjBmRG5PWkt6OUw?oc=5",
+   "source": "연합뉴스",
+   "cats": [
+    "sales"
+   ],
+   "tags": [
+    "배터리",
+    "관세·통상"
+   ]
+  },
+  {
+   "id": "a8e06ee311",
+   "date": "2026-12-12",
+   "title": "2026 해외 바이어 초청 수출상담회 성료 1,067만 달러 수출상담·726만 달러 LOI 성과",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5TUHhvaG9ETDRXekFSVncxVWF4bUZpMEg0UC1Xdno1SGw4TGFmNmFBek5vYVRMUzMzbTljR1FQM0F4N2pyMzIydjBOYXdqd09jcFdPQVNtSmkxcGhIbkNvX3dzWU9Ibzk3bEd2eQ?oc=5",
+   "source": "일간제주",
+   "cats": [
+    "sales"
+   ],
+   "tags": []
   },
   {
    "id": "9f1ce7ad7f",
