@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 00:20",
+ "updated": "2026-12-16 18:28",
  "items": [
   {
    "id": "1f2417e65d",
@@ -7,6 +7,562 @@
    "title": "전남광주 수출 늘었지만 흑자는 반토막",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE56TXk2Q285N2Fmc0JNRFp5a09fSk5FUC1LcFJhOUhUZ01tekN0VmNWelRUbm5IcWc4T2Q2SkhYZ0FrR04xOFRsbkYzQnc3d0xmWlhxdS1TWVozem50a0pIQ3lRSzdmVEI5aGc?oc=5",
    "source": "광주드림",
+   "cats": [
+    "sales"
+   ],
+   "tags": []
+  },
+  {
+   "id": "a94353bc1a",
+   "date": "2026-12-16",
+   "title": "대만 컨테이너선 3사, 10ㆍ11월 매출 증가폭 한층 확대...연초까지는 춘절 전 출하 본격화로 운임 상승도",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB2Uml6b0FCY3RjR083UUlXWDNtZ3NwT2Y0QzlNTXRfMGZKOEFHXzhHT3V0NjRyc2hPZkZqa0dHeGNEcjQ3aUoybFpDWlBSSVJqOWV2T1lqWW1Qcm1iNlM2TVlSZlpYVnJSY0M2WVVZLXZIS00?oc=5",
+   "source": "쉬핑뉴스넷",
+   "cats": [
+    "log"
+   ],
+   "tags": [
+    "컨테이너 해운"
+   ]
+  },
+  {
+   "id": "7ca3205a67",
+   "date": "2026-12-16",
+   "title": "[데일리토픽] 미주 내리고 유럽 뛰고···부산발 해상운임 양극화에 해운업계 '고심'",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA2TnliSHpwVDRjV0k3UkdLZ2RqMExPQzk4M1JNN2s0a0s4Zm03UGVxaUkzN2RaTG5qNE41b3Fwc2wwYmw3N3RMNTlCT3ZnbHNYUVZQMGxGaV96WlNnSUJvNFVxVWlURnNm0gFrQVVfeXFMUHdQNlhwSy1aT05yMlFRT201MjJMWXpQWlNmWHNaTHBLMG12Mmw3RjlvNlIwLXJ3YXdPVG1QdzZ5MzByQzZURnZFWHhKNDdGZmpMUjB5VkNvWlAzSHUzUDdOR000QW01Q1k3X0E?oc=5",
+   "source": "현대경제신문",
+   "cats": [
+    "log"
+   ],
+   "tags": [
+    "컨테이너 해운"
+   ]
+  },
+  {
+   "id": "8934a9739f",
+   "date": "2026-12-16",
+   "title": "HMM, 12조 현금 쥐고 29조 베팅…2027년 해운 공급 과잉 넘을까",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5xSlNqb19IS185NW9VWno5U1FmeEFKMTdzYU9hTlJ1b2RPclVlTk1kNkRnYUNoYVZxSWoyazFKN3Z3dTVEQk9iRVQ2UW02SDFaaG0wQWFMRU9UMnVmTW5aZmM2VjBIb2hhQnM0?oc=5",
+   "source": "라이센스뉴스",
+   "cats": [
+    "log"
+   ],
+   "tags": [
+    "HMM"
+   ]
+  },
+  {
+   "id": "8e19863620",
+   "date": "2026-12-16",
+   "title": "지정학 리스크에 출렁이는 해상운임…국적선사·수출기업 공동 대응",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1KSk9nYVAxSE1zdTFHNjZrMDhyd0dkdFMzbmx5aHQxNGdKLW1FUHdfZnAyUWVfazJTMVRxaFFQUU5Pc1lLbUJFMzhJR1pNSzJ5MElIY1Y0VEliNklOVG56RHlWNl8?oc=5",
+   "source": "디지털데일리",
+   "cats": [
+    "sales",
+    "log"
+   ],
+   "tags": [
+    "컨테이너 해운"
+   ]
+  },
+  {
+   "id": "53e5fec7ad",
+   "date": "2026-12-16",
+   "title": "부산 선·화주 “내년 운임 변수 대비…수출 운송주권 확보해야”",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE55WDZ2M1Y3dUcyUWFvczlkZFNBME1VTm1WakdVRmJzZnktRkVRdDA1OU5NVS1EWG5Yb0JVNUJmODFaREkwa0VuOTRsZHZ2VjlHLXprZlJPaFN6SGVQdThVTFFuUVhDNkpQZ1RvU0JLQXBRUERO?oc=5",
+   "source": "부산일보",
+   "cats": [
+    "sales",
+    "log"
+   ],
+   "tags": [
+    "컨테이너 해운"
+   ]
+  },
+  {
+   "id": "8418a10c5b",
+   "date": "2026-12-16",
+   "title": "해운협회, 부산 선·화주와 소통…\"해상운임 변동 공동대응\"",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBvd0JIWFliX1NiMFpWaWdCa01tS1VyWEZHYzdBWnVRWHZDakI4Y1A5RWtKZVNRYnNPT0pMNzVISk9zWnhBSVYyZU1NNldyS19BS2YxTkx0bnpWNWg4dS1jNmZGUWYtRVk1OEN2dg?oc=5",
+   "source": "뉴스락",
+   "cats": [
+    "log"
+   ],
+   "tags": [
+    "컨테이너 해운"
+   ]
+  },
+  {
+   "id": "e2a51fedb8",
+   "date": "2026-12-16",
+   "title": "해운주 흔들리는데… HMM만 웃었다",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1TWmhRWU9XNkh2bXIzTURSZ0hJdXRkMGJGR0tkRkstSnlsUlhpR2tZdDhPaWhScHc0cEh3VUVSVUEyeTcydkhnR21qTVF5bE9oanlKaXlieTVsMzBNQnVWUHJnZVZtODlIaVh3X0xHcTBpMW_SAXdBVV95cUxNMDJtQklXWm1sWEpidlhOZDkySkhmUl9HSHVaUFlNYVhjYW5LV2IxVWtCZkJsd0YzRHhIREY1WnFTa2EzUi0tV1NuUkFPNjVTNWVUUm92QU1rWFNjd29hblNJanVQRnN5Y0d2MERHcTdVZDB6cWxOSQ?oc=5",
+   "source": "핀포인트뉴스",
+   "cats": [
+    "log"
+   ],
+   "tags": [
+    "HMM"
+   ]
+  },
+  {
+   "id": "84b365052e",
+   "date": "2026-12-16",
+   "title": "부산 선사·화주, 내년 해상운임 변수 점검…공동 대응 논의",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9kek1SQ0FKQk5BZ0RxbWZPdWVrUlVFNzZFaUpGOVBrYm52N0ZUa0wtQ3JuTF9PWDFMdGN3UEVhZmFNb1hteTItV1U5cmd3akdSZEw4QkdBSXQ0SmxKNkJPLVdtNnN6VC04UUtGNdIBb0FVX3lxTE9OS1NBNFJlYU5lRDVTcDRJc0VxblZTNDBYOWF4Ym5Ld2tYaDA5M2JkeVhsb0lkRWNjMDlzeXZBeEhGejY0V1M0bjVKbmd3RE9kbGQ1RTBzSk1pdi0wMjJUM1JMTnlZaHQ5UlpXOUVwZw?oc=5",
+   "source": "한스경제",
+   "cats": [
+    "log"
+   ],
+   "tags": [
+    "컨테이너 해운"
+   ]
+  },
+  {
+   "id": "eb2a70219d",
+   "date": "2026-12-16",
+   "title": "산업 전반 불황 속 '초호황' 구가한 해운업계...2027년 역시 선사들 우위 협상력 예상",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9RR29IbnhNSmRqYXFFSVdlSGRyQWxIRHdrLVNOem5MOHdFMUt2LUthaE1fdHpkQXgyNG5lUFNsT21jNGE1eERQNV9SUDBTQUkycnNndW5LNGd0eExVVmNpMllvaXRySFU2OTBUNUY4Z1V1X2s?oc=5",
+   "source": "쉬핑뉴스넷",
+   "cats": [
+    "log"
+   ],
+   "tags": []
+  },
+  {
+   "id": "a384d88458",
+   "date": "2026-12-16",
+   "title": "日, 무역적자 7개월 연속...원유 수입단가 사상 최고",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9yZHJ4VDh4c001Z0ZtVGtaN0NBajNvSjZwak5HenIyOXpmU0hvc2NISFdGajlQbWNlZmVrc21sNUlUczlzcnY3QWlucENwRkVVQlNtY05YX0U0QmVl?oc=5",
+   "source": "뉴스핌",
+   "cats": [
+    "sales"
+   ],
+   "tags": []
+  },
+  {
+   "id": "3a0ae42363",
+   "date": "2026-12-16",
+   "title": "유가 상승에 日 11월 무역수지, 7개월 연속 적자 기록",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBZdl9XVnhLUXVaTTlWcGhhS1JuRjFQNk80Q0c5Zll0c3Boa2lFQlJmaFplRGtjRUlmWVJybWhSM0R2SDdRZy1YT04zY01pd2tvV0xjTFJ0dXFjb0JJYl9FTdIBeEFVX3lxTE5xSjV2Yzg3V1cwT2wtQlNfUVZ2a0FlTmRka3g1cVJQbzV5ZU5VS1YwaTlhUTFTZ3NXQ2I2LXN6aUc0aE1LczhTQS1VamFDdVNGVDVLTFdQY281LVc0Rm5WaU1oOUhFTUZJenpTZXpTZXhyczN6SldkcQ?oc=5",
+   "source": "뉴시스",
+   "cats": [
+    "sales"
+   ],
+   "tags": []
+  },
+  {
+   "id": "5448ac4c3c",
+   "date": "2026-12-16",
+   "title": "日 11월 수출, 전년 동월 대비 11.5% 증가에도 무역적자 확대",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBRNi1mdHg5SGVDQ1NObExGRGhmNlF5MDFYY1c1SUFoY1dYM0FKV2RRa0V2UlNIUVFnSTBNdW1QSlAzYkpfUjhMM05WZG04Y0x4RDhfYXZCTdIBXEFVX3lxTE9laVhEdF9rQldkWjZfNzVFN085VHVuN3MxMUVLOENOUmNyUzVwTmtFeU83OTNUWnRyUE8zZVlZZWpla2hTdVh4TXFMOXNNaWUxMm9HZWRfUTNJWGZf?oc=5",
+   "source": "토큰포스트",
+   "cats": [
+    "sales"
+   ],
+   "tags": []
+  },
+  {
+   "id": "158aa43640",
+   "date": "2026-12-16",
+   "title": "칠레 1~11월 수출 1169억 달러…구리·리튬 생산 '최대'",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1oel84a2xQWERXWmZLWmVYT3dtMnVRUGUyZldvMktHTURqbk9MekNRWF9reFJ5S3hyTUN6WFRTYklXbk90VkpMcFVoU1A4TDQ4S2VKdlpmd0pOUXZDbjdxYWVBZ2VxX1N3?oc=5",
+   "source": "국제통상신문",
+   "cats": [
+    "sales"
+   ],
+   "tags": []
+  },
+  {
+   "id": "8df5a48c6c",
+   "date": "2026-12-16",
+   "title": "일본 11월 무역적자 1.22조 엔…원유 수입액 84%↑",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5GUU1FS1p3YUJMVHZXbnI0bE9iUFc0bFJoQVJ6NkJ0STA1NXg5RTNhWXFnUGtteUdIS0Exd3U3VmRtM1hrWVJaTExkVklaMDRBUzM4Yy1IRDRMOVgwaDhzb2dOQWZmcmJvYmRnbndR?oc=5",
+   "source": "팸타임스 FAM Times",
+   "cats": [
+    "sales"
+   ],
+   "tags": []
+  },
+  {
+   "id": "c862da8651",
+   "date": "2026-12-16",
+   "title": "일본 무역수지 7개월째 적자…원유값 급등에 11월 10조원대",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5JNWV4T3kzY3dCNGJqajJOS1NVMkhBYy05UFl1RWdQaktTRlNtZUNzVm9pWGsxbkR0UkdLLTlQaGVrc01yMlNEX19sUQ?oc=5",
+   "source": "재경일보",
+   "cats": [
+    "sales"
+   ],
+   "tags": []
+  },
+  {
+   "id": "3679cd1420",
+   "date": "2026-12-16",
+   "title": "일본 2026년 11월 무역적자 확대…수입 27.5% 증가 - 뉴스 및 통계",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeWg0REdVT0lDTUppWDlnelZRbUM3TUtILV9icmVhejh3MUxHTGRDbzVmR2RBclRnSzJUVHl3cjZPcnN0X3VUQl9OdWFERHVlSUJJM1JIeUdBUDlZLUR5ZkRDLVh5dFlCRlF2RWwtNkU4Vk9ieGdReW56VVRCb1prbHhBRDU2SUxsTVFQY3BtckcxN2NxY0E?oc=5",
+   "source": "IndexBox",
+   "cats": [
+    "sales"
+   ],
+   "tags": []
+  },
+  {
+   "id": "6987efa7a3",
+   "date": "2026-12-16",
+   "title": "노르웨이 흰살생선 수출, 50주 실적 엇갈려 - 뉴스 및 통계",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcEhtUTZTVnQzdElGbnVfMGd3SUctM3NJUDNNeFlUR0VYeFVsdF9PVW1EUW5ZX1lMX3VVNG5Kdl9nNXg2MFJnMk1CSFpId2RKN0hIT1NVSE0zaXVSQXJfNld0bXp1a1hrYkY1Ykt2RUhCYmZIOWNIdXRELVdKME9GcEhrdV9Mck5YNzVQVHdvRmI?oc=5",
+   "source": "IndexBox",
+   "cats": [
+    "sales"
+   ],
+   "tags": []
+  },
+  {
+   "id": "aaf758e875",
+   "date": "2026-12-16",
+   "title": "원·달러 환율 1,350원 돌파…달러 강세에 한 달여 만에 최고",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzREpGQnpXSndPaDZzWkRMbUVmc0pWZGg0SFdLOGJSSFBPZXBOQ0tQdm5zSGJTMTRzbFBrcUFDLUt1QWtjLUlvNVFKUkJ5Y2NwVTBHQWp4bGwxY0VpMGlhbjFzRDloakVxRU1IV2lEZkvSAXRBVV95cUxOZTd6RGV2ZHFydGJDVExuT0kzY3ltZnJ1LUVvekVJODgtN0d4ZFM1VlA3bS1LTndkRmhHNG1fTUFReWpJSlQ4TnZUZkJTM2c3MVRyZG9Gd2hWbGtNSDYtUlJJbTRxUE5SSFZWWXBlREJ3MnhZbA?oc=5",
+   "source": "산경투데이",
+   "cats": [
+    "sales"
+   ],
+   "tags": [
+    "외환"
+   ]
+  },
+  {
+   "id": "cdca03e1ac",
+   "date": "2026-12-16",
+   "title": "원-달러 환율 1350원으로 ‘껑충’…코스피는 간신히 5천선",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9KTWFvbDJ5dTJqQThvcGdISHJOQWpuVVVQS053R2szekttQ0JqaVFQTXdjNUxOVlQ5VFJUb0t0RXktVTEybFdxTVpaU2pFSkVpYWtyNWc0eFZvODFMTFlGY24xRlhPTFE?oc=5",
+   "source": "한겨레",
+   "cats": [
+    "sales"
+   ],
+   "tags": [
+    "외환"
+   ]
+  },
+  {
+   "id": "afc48f9839",
+   "date": "2026-12-16",
+   "title": "무역협회 \"AI 훈풍에 한국 수출 내년에도 1조 달러 돌파\"",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1uVXFDeE9DY25FYlpjR0VqS1J6bXpTNW5VUGlxOGZPTEZDR0lXNFNhOXhKSk40MFEwaEFVeHJ5b2FiVlA1aFBESmVCNHFiNFoxVVg2WjZyS3JSdzZoNlRuVWZSMVBCSWxUT05r?oc=5",
+   "source": "물류신문",
+   "cats": [
+    "sales"
+   ],
+   "tags": []
+  },
+  {
+   "id": "0802c93939",
+   "date": "2026-12-16",
+   "title": "원/달러 환율 이틀새 30원 가까이 상승…1,350원선 올라",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBXU1FnLXRESmNveUFWRFE5ZktVbVZhNVk2b0MwRkNRbjlERDlLYTNlSU10bDRaUVRNRTNkRm02amxoLXZXZlF0U3NKbXBsQ2xibU1pUE1ldG5QVWZFcjBVR9IBYEFVX3lxTFBXU1FnLXRESmNveUFWRFE5ZktVbVZhNVk2b0MwRkNRbjlERDlLYTNlSU10bDRaUVRNRTNkRm02amxoLXZXZlF0U3NKbXBsQ2xibU1pUE1ldG5QVWZFcjBVRw?oc=5",
+   "source": "연합뉴스",
+   "cats": [
+    "sales"
+   ],
+   "tags": [
+    "외환"
+   ]
+  },
+  {
+   "id": "22a1bfeb4e",
+   "date": "2026-12-16",
+   "title": "韓 수출 내년 1조4000억 달러 향하나…반도체 호황 속 美·EU 통상장벽 변수",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBXWTRCVzhVM21zUVFSUl9wSWRhZGtUMS15clQtRXV1OHpBMVNhMjd2SkdIUlFEWVJsUUtpeExIUl9sMG5rWDE0M3VLNV9TQnY0RDgtangxRVIwN2NES184VzBtUDBEZWdvR2c?oc=5",
+   "source": "nbn 시사경제",
+   "cats": [
+    "sales"
+   ],
+   "tags": [
+    "반도체",
+    "관세·통상"
+   ]
+  },
+  {
+   "id": "f7663849cf",
+   "date": "2026-12-16",
+   "title": "원·달러 환율, 1343.4원 출발…반도체 기업 달러 매도에 소폭 하락",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE00WG9mY0ZENXZvSkdoaEdsX1J4VFM2bTA1QU13OFFfbDVRckpnb09xeFQwbTY2UFBVUmFvbEx3UnliZC1EUkpFNnJjZE4tTmI0X1BHV3JWVXpqNFRjNTQzR1RNbWhOYkZw0gFsQVVfeXFMTkRSX2lieHh0UUJrajJDT1VTSlp2anBCNkNIS0dPMVB3Qm0xNTVaeWszdzJwQkljb2VwR0VCWmtjRVBKYjJmeVM3N1YzYUFDZTEzSzhwVWZObzJNMXNmWTFUTzdXeVJmRVJvZjRT?oc=5",
+   "source": "직썰",
+   "cats": [
+    "sales"
+   ],
+   "tags": [
+    "반도체",
+    "외환"
+   ]
+  },
+  {
+   "id": "0ea5dba9c2",
+   "date": "2026-12-16",
+   "title": "원유값 내리고 반도체 출하 늘고…11월 수입물가 4.1% 하락·수출물량 45% 증가",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE42eGJXdVFzM0JDMHhIcVV6OXBoYXM1Q0pvRFV4M0pEeDdIZ2ljbG5iYUhYRnNjZ0tRUlF2ZS05RlVOWFl3eHJ5OXRKbTYxcGRfeDcyOW1aR2ZnTTNsR1BwZ1ZnWkI5aUc2MmlYRtIBcEFVX3lxTE1ZZG1HU0lmVTF4WG8xZDlZUm84Umx3U0tvc1V5WTRaM2t1NmVtSjVUTnBFTWQ5Tm9VT2hVdHNKa2lpdGluY01xaTY2NG41Z1lLd193cVJBTlZtX2dFYkl4Y3Y1aF84X2pzQWJiMWIyVkI?oc=5",
+   "source": "내외뉴스통신",
+   "cats": [
+    "sales"
+   ],
+   "tags": [
+    "반도체"
+   ]
+  },
+  {
+   "id": "c58f5e11e5",
+   "date": "2026-12-16",
+   "title": "원·달러 환율, 달러 숨고르기에도 상승 압력…1340원대 공방 주목",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4zNGxEVFdvdmt5bzVXR1FKeVpkaXZudXpGc3lvcXZjTGlNOHZfLTlYU0loZTlpSFRZbDcyVnpsSldIVndnNUJSdjZuZFl1TlpkdmducmhJRmNDNmN5Z3l3?oc=5",
+   "source": "조세일보",
+   "cats": [
+    "sales"
+   ],
+   "tags": [
+    "외환"
+   ]
+  },
+  {
+   "id": "b54c49279d",
+   "date": "2026-12-16",
+   "title": "대구세관, 美 관세 위기 대응 앞장…수출기업 지원 ‘대상’",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5GMnJJSXFxQTBjU2tjdFVpQXJkUjhJaVlnNzNNcTNDWWoxaUdGYkVnakJKb0VUSVJWM01mQlkyZnFhSGJNX1FIWlVOeUxJcXBlMUNqa2xsdVBQdHVRLV96SmpNMA?oc=5",
+   "source": "조세금융신문",
+   "cats": [
+    "sales"
+   ],
+   "tags": [
+    "관세·통상"
+   ]
+  },
+  {
+   "id": "4146fde9a1",
+   "date": "2026-12-16",
+   "title": "미국·콜롬비아, 신규 무역협정 발표 임박…추가 관세 완화 주목",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9MdG0xSTBUOENPYTR5TlVma2VpVU9oUksxbE4wRzI3ckxFRHV2SXNlR1hOS0FRWjYxbHF0Y1R3ZjFIVTBpSDRWM0ZNOTFEb2htWXE3WlhSN2w0Sng0TWg0ZUpzQ1lOQ0ZS?oc=5",
+   "source": "국제통상신문",
+   "cats": [
+    "sales"
+   ],
+   "tags": [
+    "관세·통상"
+   ]
+  },
+  {
+   "id": "67f982911c",
+   "date": "2026-12-16",
+   "title": "내년에도 '수출 1조 달러' 전망…'보호무역주의 확대'는 변수",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9LdmNHV0xYQ0lGOS1iN1NMUzAyYmNJRnZ4MHoyamdxNDhCOGdUOEFjQnNRN2NxamJtaGs5S3IxZXBhMVVzUkFEZktuNzF6OEpTTTB0OFBGWE16T2NldEhzbnZRRUZMUi1nV3VNVNIBcEFVX3lxTE1qaDk4S1J5dDRXdmlacmNzeFZPaVdlQmZGcE5DclpZVWI1Y2M3d2FBLXVBRExCZWhIcUp3VldiWmhhSjRBd3NWYWxVcW50aXNlSktSVGdIOENNVEZmRG5Yblp2bVpILU5zUnNmR2ZkSDU?oc=5",
+   "source": "반론보도닷컴",
+   "cats": [
+    "sales"
+   ],
+   "tags": []
+  },
+  {
+   "id": "7e00cf52d9",
+   "date": "2026-12-16",
+   "title": "2027년 韓 수출, 2년 연속 1조 달러 달성 기대",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBleXpwRzhucFJiWnRGb2o4dUVhZDhUcE1VYnBIM194blBnaGhnMkkyWXR0bE9GUGRWRXJQRVhUbzlxNmp2dVpmWWJjaU1HZmJVb3RvOWJRNEI4d3ZZVHROQUlscTdIalJxRFE?oc=5",
+   "source": "철강금속신문",
+   "cats": [
+    "sales"
+   ],
+   "tags": []
+  },
+  {
+   "id": "adf88b4256",
+   "date": "2026-12-16",
+   "title": "충남경제진흥원, FTA 활용 장관 표창",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBqUDBQTWtIQUFSbEl0S3FMa0hiaTV0S0stTV9MTWlWbmVJV3V4T0dqQUxxcXVURXpLVEE3VFMxYVVmYmoxSC1Ja1ZBM19DYnluMnF1MFR1VHJzdzZzOEJCWmJOTDdEVDhocFBPM09Uc3hIUQ?oc=5",
+   "source": "투데이충남",
+   "cats": [
+    "sales"
+   ],
+   "tags": [
+    "관세·통상"
+   ]
+  },
+  {
+   "id": "e09fac5263",
+   "date": "2026-12-16",
+   "title": "수출 중소기업 해외 관세 환급 지원체계 구축 추진…국회서 정책토론회",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1hSmdWbjZWQkxIOWpCS1pJdkIzOTRQTmV6b3ZUaFVRR3REUVBaY2Uxc1hqakpucWpOSV9FRFE0UEphQjNtTTNuNGhwZ0FiRHpMQVpHUG9IemlFekpsandDSGtGdUl6TENOaFFJ?oc=5",
+   "source": "해사신문",
+   "cats": [
+    "sales"
+   ],
+   "tags": [
+    "관세·통상"
+   ]
+  },
+  {
+   "id": "1c71649b8c",
+   "date": "2026-12-16",
+   "title": "캐나다엔 철강관세 면제, EU엔 '한국산 차별' 방지 요청…李의 G20 통상외교",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5iRHdIVExIclNzd3dheWozUXpyYkpYOXBJQmJTZ1UwTmF5eHM4NnR0MWQxRmZHaWJaWmN4Yjl1OFc2dC1KZGVJeFFxR1Flb0N5Mjlobl85eVhfUzd2S1ZPekVFQWJRY2l2azZKMzhUMNIBc0FVX3lxTE91N2NEQzBnWjRacFhDNldLTXQ4a05DN2VnS3FqSXQ0cFNFZlR2c0VQNTV5RHR2dnJDdVlXOGQtSFd4Mmg4cmNsLVNXTU1rZDBYZGlUbE9HM0g0MVZhbjlWdEdXYXE4TkFwNjVnc2p2VEUwVWs?oc=5",
+   "source": "데일리한국",
+   "cats": [
+    "sales"
+   ],
+   "tags": [
+    "관세·통상"
+   ]
+  },
+  {
+   "id": "7f8989d999",
+   "date": "2026-12-16",
+   "title": "관세 해법 빠진 채 G20 폐막···韓기업 불확실성 여전",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBfVzJuN0xHN09NTlpYNjZkOUZ6VGdXTmZDU1RvY0dGdlZpZGFjdTJXMWhmM01sQmVVSWhTbjJ0aGZWRnNsTjF3NlN2ZFF5RWU4QVVoOWtPdEphVTBYUkZYZGktYlFJTDdLLWc?oc=5",
+   "source": "서울파이낸스",
+   "cats": [
+    "sales"
+   ],
+   "tags": [
+    "관세·통상"
+   ]
+  },
+  {
+   "id": "330f4916a3",
+   "date": "2026-12-16",
+   "title": "\"4조 관세 환급 길 열렸는데 수혜 48곳뿐…중기 '원스톱 지원' 시급\"",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBWdFU4OEIxNDlQTDZHSGxndUdaSlRndzRFaDVBb2JwaTJaYzJLVmhNQllrUloyenVFaWphLTlVaDdpZERMbGhxSUJwZ0JQd2ltSGduRk50LUpIZTREWVNSSmpmb1k?oc=5",
+   "source": "아시아경제",
+   "cats": [
+    "sales"
+   ],
+   "tags": [
+    "관세·통상"
+   ]
+  },
+  {
+   "id": "56d31faea4",
+   "date": "2026-12-16",
+   "title": "[기획-메르코스코프] ① 美·멕시코 관세협상 불발…한국 자동차 부품업계 부담 커지나",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9iQkd0X2dkSzlMRVA4bUxWbWZrZEZOS19kczJyTkd4VWo3cW9nOXpaLWFhUm9Uc1AwNGp0ZnlkeVQxZDQ0dGpQdmppT1VEWnJlbUMzbHlnN251UkZaQ0JnWmtjWklIc3Fn?oc=5",
+   "source": "국제통상신문",
+   "cats": [
+    "sales"
+   ],
+   "tags": [
+    "자동차",
+    "관세·통상"
+   ]
+  },
+  {
+   "id": "19d9af34a6",
+   "date": "2026-12-16",
+   "title": "악화하는 통상환경, 지혜로운 대미 투자 전략",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB0QzY2d1BVY1BsbUNIb2FwUWhqZzBEYUlZWGpfUV9OY2JZSkdMbGVuNW91YnNETEM0U0NSVzliSTdORElKQzJGa2tTNzVzZG1UXzFORjJMSVFBczJOUUZ5VC1SUVMxWDFBZ1RYZWVYV0RNRXM?oc=5",
+   "source": "마켓인",
+   "cats": [
+    "sales"
+   ],
+   "tags": [
+    "관세·통상"
+   ]
+  },
+  {
+   "id": "4ce57c5cf5",
+   "date": "2026-12-16",
+   "title": "부산 기계부품 수출 지원…\"강서·사상·사하 묶어야\"",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5BRUtCb3MtZlFPcVd1dXoybkFWS1VFWl83ejhJcUd3OFlaWDFqTTdUVEZ5d2ZwUVBoOFpNazZzMFVQNXliMUVxNWs3c2VEOFJITVhIR05HS0Zoc3YyWTdYRTN2Vi1SekRucm5lRnJRY1FpbmhuVVBCNNIBeEFVX3lxTE5BRUtCb3MtZlFPcVd1dXoybkFWS1VFWl83ejhJcUd3OFlaWDFqTTdUVEZ5d2ZwUVBoOFpNazZzMFVQNXliMUVxNWs3c2VEOFJITVhIR05HS0Zoc3YyWTdYRTN2Vi1SekRucm5lRnJRY1FpbmhuVVBCNA?oc=5",
+   "source": "뉴시스",
+   "cats": [
+    "sales"
+   ],
+   "tags": []
+  },
+  {
+   "id": "e9d39a8c4e",
+   "date": "2026-12-16",
+   "title": "[기획-메르코스코프] ② 美·멕시코 관세협상 불발…멕시코, 3국 공동 대응으로 맞불",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1QU0ZaZWZKZk1hWHJUYXlGclRXYzNwbk5BejUxWks1SXpjMjBXTUFZR3RieG5JNlBmdnUycnE3Mnpmbkk2RDZyODJkZVZZSkxfNTVxNk5XYjUyNlF6TTMzS21UYWlQVWRh?oc=5",
+   "source": "국제통상신문",
+   "cats": [
+    "sales"
+   ],
+   "tags": [
+    "관세·통상"
+   ]
+  },
+  {
+   "id": "d34e5f5e66",
+   "date": "2026-12-16",
+   "title": "한국무역협회, ‘2027 세계경제통상전망 세미나’ 개최",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB1Y3p5NDYxd2piMkhRSXdSRHljaUtrYlBlTnI4ektUaG9OVG1fYWNpdzE5dkNVY1VnNzZRUlJsUFd0UU9iMFF5TWV4VWRDZVlxeHV3a3ZIeU95WTZrWjM2SWtlbXhkbEFYTlk4?oc=5",
+   "source": "CNB뉴스",
+   "cats": [
+    "sales"
+   ],
+   "tags": [
+    "관세·통상"
+   ]
+  },
+  {
+   "id": "05747e1f62",
+   "date": "2026-12-16",
+   "title": "[아듀 2026] 美 관세에 뒤집힌 車 생산 지도… 생존 위한 투자, 수익성은 부담",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5WRjJzWElkamg5YjdLRGtSVnFZN0hobnlxUTktMldJZHhpR0hhNWRUUkFBWDU5TXVvXzVVb3Q5WHJvcnlHaXp4eW5xaTk4S2J5Tm85VGV4R1pSVENkOG5EZzdEZzVpWEJDYWFjYW5iVzTSAXRBVV95cUxNX21zLUFVY3ZEb2JaMTFJYTFFRUt2Q1RpenBUaHBzbjJtM3NuV2NIRFNVTWdjMjJPOG9FVlA4dC1NbkctMmxfTXJRU0hNbWc0T2lnNlc3WjJ0VXJ3X29zQi03b1M3cW5wVjZ0SHFfbGZNVHBXeA?oc=5",
+   "source": "IT조선",
+   "cats": [
+    "sales"
+   ],
+   "tags": [
+    "관세·통상"
+   ]
+  },
+  {
+   "id": "a468936238",
+   "date": "2026-12-16",
+   "title": "충남경제진흥원, FTA 활용 성과 인정…산업통상부 장관 기관 표창 - 보도자료 | 기사",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FOGpPTnk3OHpnZEpmaUFlZHM2enNJMTZTaUNkbGNiaGt2TDUtR2lLZTI3RWNUdW5uczhSa1RFOUxKLUc0VV9tY25yY3kwWENJWVlCS0VzbV9Pend0MWQw?oc=5",
+   "source": "더팩트",
+   "cats": [
+    "sales"
+   ],
+   "tags": [
+    "관세·통상"
+   ]
+  },
+  {
+   "id": "544e1126ac",
+   "date": "2026-12-16",
+   "title": "고양국제박람회재단·KOTRA, MICE·화훼산업 해외 판로 넓힌다",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE00dGhhVnNzRnFZemJaRUxRdGVROE5jWWhpeXBneGNfRHl5a19jUjZUWEh0amVZdU9jbFd3UlZjYWxWQy1GQTc2dTVqSGRaMFkwc0o5djZRVkNubE56Mi1Od0ZNN1VMbk3SAWtBVV95cUxPRXBWYnZQSVVBSV9tNThSLU5PSmc0b1Y2LTBWYktiR2lpME1zX2hqTW5pend0ZDRRenRnUDBiSXdFSWMxeDVvenB0RHFCcHFtV1VlVFlGcDRHSXhwRGR0SkQxZlRfaTU2RnZrOA?oc=5",
+   "source": "현대경제신문",
+   "cats": [
+    "sales"
+   ],
+   "tags": []
+  },
+  {
+   "id": "5fb53e4f46",
+   "date": "2026-12-16",
+   "title": "고양국제박람회재단-KOTRA, MICE·화훼산업 글로벌 경쟁력 강화 협력",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5RRUZrV3M4azNuWXgwTC1CNWl4MUo0aXVyVEhZQTJpdjM3bW5uNHM4cHA0MEU0b21wLUFLalBKRFpHWjljeW10RU55T3gyekpuczUzblNvMkYxYWRZcGtvSnp4ZFBkYVk?oc=5",
+   "source": "문화저널21",
+   "cats": [
+    "sales"
+   ],
+   "tags": []
+  },
+  {
+   "id": "2b400774f1",
+   "date": "2026-12-16",
+   "title": "바디프랜드, '세계일류상품' 6년 연속 유지…기술 수출 계약 6곳",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5QQWZwMHRmWXpjdUJCLUVDZXMyN3I0OEZtVXJXNDk0M2ZQYVcxOUgyOGF1SG42NjdFRkRpY1pSZlBwYjBjYUlTWVcwV3F2aU9zU2d0b2lXekR3dw?oc=5",
+   "source": "한국경제",
+   "cats": [
+    "sales"
+   ],
+   "tags": []
+  },
+  {
+   "id": "749a7b256e",
+   "date": "2026-12-16",
+   "title": "식품안전 경쟁력이 수출로… 중소 K-푸드 기업 300억 원 수출 성과",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE52bDBFTTZHT0FGTVBfbVdIN2lxRDM5UW9mVFJkRWd1WE4xUzZRa0JFMUswVmh2bjdkSk13dGdUdG16N1lXbDVKWXRQT29XcWh2OGQ4Q2Y4eTRXZTJSejkyYkNRQzRRMEdfSjlF?oc=5",
+   "source": "현대경제",
    "cats": [
     "sales"
    ],
@@ -759,6 +1315,189 @@
    "source": "이코노미트리뷴",
    "cats": [
     "sales"
+   ],
+   "tags": []
+  },
+  {
+   "id": "472913ccc1",
+   "date": "2026-12-15",
+   "title": "11월 ICT 수출 역대 최대…중소·중견기업은 1.7% 감소",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE51dGlYVjdGcGwyUXhoaHNWWk9UWDR4T09vX1V0VGtZQXphZmxuUV9GUXZZLUxvNjA5cW9kLWpDU3E0eHZ5OFFlemc0S3FfUHVtV085NFUxNFkyaGo3ZEhSVDJWbllSekpuV3Fwc3RR?oc=5",
+   "source": "이포커스",
+   "cats": [
+    "sales"
+   ],
+   "tags": []
+  },
+  {
+   "id": "5606ea89db",
+   "date": "2026-12-15",
+   "title": "스페인 2024년 산업 생산·수출·수입 의존도 - 뉴스 및 통계",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOVNBUHljS21IaFl1XzJnQmFyWmw4enBEb0dQY1hsRzM1aGwwRS01NnZvQTJaZ3ZrZ3pQd1ZuQUNUMS0xWXdNWmhMeUUyZk1aTDVFd2d0elBLUGhiQUZxTTNKMUcwdWw5X3MyM0drbVNBLVlPMlYxOWNsRE90U19ZS1ZhN3B1QTVTNWhvWDBBVFptTkY1bWc?oc=5",
+   "source": "IndexBox",
+   "cats": [
+    "sales"
+   ],
+   "tags": []
+  },
+  {
+   "id": "f5e31a03ea",
+   "date": "2026-12-15",
+   "title": "수출 호황 비켜간 자동차, 환율에 가격도 깎여",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBHRGJLZjNwWlB0R1NQcy1ONExvNzJZWkpJbmdDTXFUemlTaWFwQUpkTGJHWnFrcDZRZ05NMFZLZEJrVWtoNGNjbE9LenlRYTUtWEFQNmU0MmdUSnM3ODlVLUR2ZlpVeXBrVzBlbNIBcEFVX3lxTE5ZNWxYTHU2T09semZJcENwWFhwQ2x2UVE2dFNJYmhrMnhILWFtcGVsQ3lBeTgtVWhvMzlZU0JNaGFXcmRUZ3A0MGhVcGFWNWZqeTVpLUtJNEZuMDMwRGlwZjVDUE9FQ0MxTnVFX0pidEE?oc=5",
+   "source": "데이터솜",
+   "cats": [
+    "sales"
+   ],
+   "tags": [
+    "자동차",
+    "외환"
+   ]
+  },
+  {
+   "id": "89f2169662",
+   "date": "2026-12-15",
+   "title": "불가리아, 스페인·이탈리아로 핸디사이즈급 옥수수 수출 재개 - 뉴스 및 통계",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZ1ZDLUR5SVhSeVVfOHJzWUpTWmluX25BeXppd1VxRWhWQlBIQ2hJY0dRODVmYWZWTk5DamJNS1FEYURxYmtRdG1GQ3pkSlNXX1ZJaWVHSlA2VUY2WktHTjFsbzN5aURUeGVnZHp6ek9wWkl2ekJ4TDJSVlNwV2VFcVdJRmpoQzRWaWE3X042bU82SXRJ?oc=5",
+   "source": "IndexBox",
+   "cats": [
+    "sales"
+   ],
+   "tags": []
+  },
+  {
+   "id": "12a47dd983",
+   "date": "2026-12-15",
+   "title": "ICC·DCO, 아프리카 중소기업 국경 간 무역 지원 협력",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSlJ2bDhFNEk0dkl0VU1xanRWeUg2T19sSHY1ejNTdVdHdldEclA0Zm02Ymx6WFhzbzdISDk1ZlRMc0czeEMwR0dmazRSWEZ4dFl1bHJGVDNudFp2S0YxTHg2YXIxaGpqb0hEbnVlc3lVZGk5UjBHS0VPRE1FU0xzTVZVUlB3ZmMwRk9iVFZLN19adEdzNDNFNjB4U1RpOU0?oc=5",
+   "source": "IndexBox",
+   "cats": [
+    "sales"
+   ],
+   "tags": []
+  },
+  {
+   "id": "3a98b97d34",
+   "date": "2026-12-15",
+   "title": "11월 수출물가 1.5% ↓…“환율 상승에도 국제유가 하락 영향”",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MUzJBOU5Wcmxubl9sUWNjcURtNE9fSnNORm1CWlVzWUwtOHFFMUVGVDBUSmgxQXYyMTgwZWY5R0hnTk5IazhCZVg4QTg3d1JVVjlVSTRVNG9tMXc?oc=5",
+   "source": "KBS 뉴스",
+   "cats": [
+    "sales"
+   ],
+   "tags": [
+    "외환"
+   ]
+  },
+  {
+   "id": "e5017fb6c8",
+   "date": "2026-12-15",
+   "title": "달러·원 환율, 1324원으로 소폭 상승…美 추가 긴축에 '강달러'",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5URExfa2liWWtyWXRyajg5T1oxeTBvRU9sQU1VeGN1U3I2YnZ5aTdMQzNWQkxMcnZsY2NnZzhpM1NIYTF6RF9yZUNROVV2d21pQVhONGVsaWwtS2s?oc=5",
+   "source": "뉴스1",
+   "cats": [
+    "sales"
+   ],
+   "tags": [
+    "외환"
+   ]
+  },
+  {
+   "id": "a693151bdd",
+   "date": "2026-12-15",
+   "title": "“내년 글로벌 D램 매출 사상 첫 1조달러 돌파”…韓 수출 2년 연속 1조달러 기대",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBVcndzMk56N0dYeThlN194VzVxTnR1bHNYOXZEbjdYWnFQSnc3a2tHeTRQcjVkSl9sSFhidmppblR3LXVoN2hjUjNtdU56Zw?oc=5",
+   "source": "전자신문",
+   "cats": [
+    "sales"
+   ],
+   "tags": []
+  },
+  {
+   "id": "9c97cbc058",
+   "date": "2026-12-15",
+   "title": "국제유가 급락에 수입물가 2개월 연속 하락…반도체 수출물량은 45% 급증",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1rSU9YdW16cFZjeFR1VzZyQlRqalJ3b1gwcmxpQ1Z2bzZzWFd5azZUYUNFMmt6V2YzTjY5MGY3NEhhb29pb2FpX3JjOUU5VkJKUzFncXhRWEZfQzhVTnF4TVhQQUZ0Mmc?oc=5",
+   "source": "청년일보",
+   "cats": [
+    "sales"
+   ],
+   "tags": [
+    "반도체"
+   ]
+  },
+  {
+   "id": "58ded6dfc0",
+   "date": "2026-12-15",
+   "title": "AI 반도체가 이끄는 ′수출 슈퍼사이클′…내년 한국 수출 18.6% 성장 전망",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hVERwT2d5aEk3VjNCNFM0T0lxWUQ2R1ZVM2dJemlsOGRNV1pFNFE4ajMzcm9SRklpWXI3YUNPWC1mM05ySDF1T3I1NVYxV0oxQ2dpQkFWT1ZOck1nZkNmR3ZrTlBZVWlWdHZVNmU1S2U3d9IBckFVX3lxTE5hVERwT2d5aEk3VjNCNFM0T0lxWUQ2R1ZVM2dJemlsOGRNV1pFNFE4ajMzcm9SRklpWXI3YUNPWC1mM05ySDF1T3I1NVYxV0oxQ2dpQkFWT1ZOck1nZkNmR3ZrTlBZVWlWdHZVNmU1S2U3dw?oc=5",
+   "source": "메가경제",
+   "cats": [
+    "sales"
+   ],
+   "tags": [
+    "반도체"
+   ]
+  },
+  {
+   "id": "f0258549a1",
+   "date": "2026-12-15",
+   "title": "강달러에 뉴욕증시도 급락…환율 상승 압력[외환브리핑]",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQc1E2akVVMy1nMVJ5cFR3Y3NsakxMM3NZeHR3RUhRY3RoMHFzcnl1cVBTU3dMR3lRWGp5OXIxOU9yd0FINWJKS3hYYmlOeWRzdEpGcGdvLWNzaGVBeUxhVUpWS1Z4Tm9tM3RnR0wtYnB0R0Q0a3dseUxJNTE5MXlRQg?oc=5",
+   "source": "이데일리",
+   "cats": [
+    "sales"
+   ],
+   "tags": [
+    "외환"
+   ]
+  },
+  {
+   "id": "8938056c29",
+   "date": "2026-12-15",
+   "title": "AI발 반도체·선박 호조에 내년 수출 18.6% 뛴다…2년 연속 1조 달러 시대",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBUZ2VrV29ja2h5V0dfOGVlNDdWVl82N2hmTVV1ZklDVXQ0Sm5XUmZKazhnTFZ3SmFITFRUV0xuN1JrZjgwdVlMOUdMd1ZYOFZySmlFa3c3c19qQdIBWEFVX3lxTE1yazVHR21pNHVsU1NtN2d3aF9lSEJ4TEJ3NkVwUHJnaXZTTDN3aW5WRHlrblVQVzdNMHYzNlVMVTZwbHJnMTZMbWFvbF9uUjBuSVJmQnp6UGE?oc=5",
+   "source": "아주경제",
+   "cats": [
+    "sales",
+    "log"
+   ],
+   "tags": [
+    "반도체"
+   ]
+  },
+  {
+   "id": "0f676d0a41",
+   "date": "2026-12-15",
+   "title": "11월 수입물가 4.1% 하락···수출물량 45% 늘며 역대 최대폭 증가",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB0U1RxZDlXVmtOU1NQUGl6Z3ZGYVBNUXAzTk9SUWNSUkZpcWJCZk16YnluV1RoWldYSzBfUlBJb0RJWmk5TlYyd2gwUC1SRWpGX013WFlMRzhEMkNpelUzRjkyUEU1Nkx5a21JbW0tS1A?oc=5",
+   "source": "투데이코리아",
+   "cats": [
+    "sales"
+   ],
+   "tags": []
+  },
+  {
+   "id": "530c64b676",
+   "date": "2026-12-15",
+   "title": "K-브랜드 성장과 수출 채널 변화, “물류기업에 새로운 기회”",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9xRkFUSzIzMUhxRTZpV2FjSTNMNWswVFdEeXRxOGgtMllqeHhWOElkZEdYWUxLNFpkRkF3bFpiZ1BLOUJ5UFNKUUgwRTFZdnhJX3hFb1NFcHFXdURCWlNEQi1sWVJpbW5odjhN?oc=5",
+   "source": "물류신문",
+   "cats": [
+    "sales",
+    "log"
+   ],
+   "tags": []
+  },
+  {
+   "id": "d3a7073be7",
+   "date": "2026-12-15",
+   "title": "KOTRA, 해외공동물류센터 참가 중소·중견기업 모집…무역관별 최대 1300만원",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9MTmRSNnpfV0JnaVVBX09FdHdOUDh4RzZTc1A1NVk5TE80YUttM01uODVBMk81LXV4Q05KQ0NTalEydi1Qc0tON1VhX1ppOTEwaG1B?oc=5",
+   "source": "패트론타임스",
+   "cats": [
+    "sales",
+    "log"
    ],
    "tags": []
   },
@@ -1539,6 +2278,17 @@
    "tags": [
     "외환"
    ]
+  },
+  {
+   "id": "551f111736",
+   "date": "2026-12-14",
+   "title": "CES 혁신상 수상, 끝이 아닌 시작 CES가 인정한 K-혁신기업, 수출 성과 이어져",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1UX2ZCRHJXc1RraTFWd1E2c0plQ2NVNjJVQmNKM2JUSENjdGU0Nld3MThIWnNRMUtJbXhDOTI4a1V6LWM5d2ZOV1RoTXo5dVFscWFNcFYyUUtqLXppWm81UW44dmU1dUE?oc=5",
+   "source": "일간대한뉴스",
+   "cats": [
+    "sales"
+   ],
+   "tags": []
   },
   {
    "id": "f90d6a18e2",
